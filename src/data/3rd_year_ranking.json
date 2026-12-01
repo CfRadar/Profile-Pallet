@@ -1,0 +1,398 @@
+[
+  {
+    "rank": 1,
+    "name": "Anurag Yadav",
+    "branch": "ETC",
+    "roll_number": "24T5111",
+    "vertical": "Content",
+    "year": "3rd",
+    "linkedin_url": "https://www.linkedin.com/in/cfradar",
+    "treat_statement": "Cause of all the hardwork and experience",
+    "status": "evaluated",
+    "final_score": 8.6,
+    "persona_scores": {
+      "tech_newbie": 8.3,
+      "normal_college_student": 8.6,
+      "new_to_professional_life": 8.7,
+      "veteran_tech_expert": 8.6
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Real outdoor portrait in a dark t-shirt against green trees/foliage with #OPENTOWORK frame; clear face, natural daylight, sharp focus."
+      },
+      "banner_image": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 9,
+        "average": 9.0,
+        "visibility": "visible",
+        "evidence": "Custom clean white/light-blue product banner showcasing 'NovaCPP — A reactive C++ web framework', 'Declarative components • Session isolation • Agentic AI', logo, and GitHub URL; crisp and authoritative."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 9,
+        "average": 9.0,
+        "visibility": "visible",
+        "evidence": "High-impact headline (SDE | C++, Python, TS, React, Node.js | Creator of NovaCPP 2k+ npm downloads | DSA Lead @ GDG | Max CF 1077). Structured About with 'What I build', 'Verified Proof', 'Seeking', and email/GitHub/Portfolio CTA. Active original technical posts 2w ago (Code Conqueror 3rd Rank 56 reactions; pixel-art portfolio; NovaCPP)."
+      },
+      "featured_section": {
+        "tech_newbie": 9,
+        "normal_college_student": 10,
+        "new_to_professional_life": 10,
+        "veteran_tech_expert": 10,
+        "average": 9.8,
+        "visibility": "visible",
+        "evidence": "Present with 3 high-signal Featured items: live NovaCPP Documentation link (nova-documentation.vercel.app), pixel-art portfolio launch post, and Nebula OS live web OS post."
+      },
+      "education_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.0,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech Electronics and Telecommunication (2024–2028) with official logo. Missing school education or CGPA."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 9,
+        "normal_college_student": 10,
+        "new_to_professional_life": 10,
+        "veteran_tech_expert": 10,
+        "average": 9.8,
+        "visibility": "visible",
+        "evidence": "Experience: DSA Lead & Content Lead at GDG On Campus IET-DAVV (1 yr 2 mos, 3 detailed bullets) and React Developer Intern at SpaceFit (5 mos, 5 metric-backed bullets + live deployment). Projects: 9 entries including NovaCPP (C++17/CMake/SQLite WAL/Redis/SSE, 1,500+ npm downloads, GitHub & docs links)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.0,
+        "visibility": "visible",
+        "evidence": "500+ connections, 684 followers; active 2w ago with multiple original technical/achievement posts (22–56 reactions, 1–6 comments)."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "80 skills listed (top: Automation, 'Asynchronus' minor typo); Licenses & certifications section absent (NPTEL certs only mentioned in About)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Anurag's profile looks like a real software engineer's showcase! His clean NovaCPP banner, clear outdoor photo, and live Featured links make it super impressive and easy to follow.",
+      "normal_college_student": "Unmatched technical depth for a 3rd-year—React internship at SpaceFit with live deployment, C++17 web framework with 2k+ npm downloads, 9 projects, and GDG DSA Lead.",
+      "new_to_professional_life": "This is how a junior SWE profile should look: metric-backed internship bullets, live deployments, documentation links in Featured, and real open-source traction. Trimming the 80-skill list and fixing 'Asynchronus' will make it spotless.",
+      "veteran_tech_expert": "Rare, genuine systems engineering depth (C++17, SQLite WAL, Redis, SSE, CMake) backed by live docs, npm downloads, and a real internship. Only nitpicks: 80 skills is bloated (including a typo 'Asynchronus'), and 'Max CF 1077' in the headline isn't high enough to advertise—let NovaCPP and SpaceFit speak."
+    },
+    "strengths": [
+      "Flagship systems project (NovaCPP in C++17 with 2k+ npm downloads, live docs, and GitHub link) featured in Banner and Featured",
+      "Real React Developer Internship at SpaceFit (5 metric-backed bullets + live URL) + 9 documented Projects",
+      "Clean, structured About with verified proof and direct GitHub/Portfolio/Email CTA"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Fix the spelling typo 'Asynchronus' in your top Skills and trim the 80-skill list down to your strongest 20–25.",
+        "Add your 12th/10th school education or current CGPA in Education if strong.",
+        "Keep posting short technical demos every 2 weeks to grow engagement."
+      ],
+      "normal_college_student": [
+        "Add your NPTEL certifications (mentioned in About) and Code Conqueror 3rd Rank to Licenses & Certifications and Honors & Awards.",
+        "Reorder your top 3 pinned skills to C++, React.js, and TypeScript/Node.js instead of 'Automation' and 'Asynchronus'.",
+        "Ask SpaceFit teammates or GDG peers to endorse your C++ and React skills."
+      ],
+      "new_to_professional_life": [
+        "Reconcile '2k+ npm downloads' in headline vs '1,500+ npm downloads' in the NovaCPP project description so numbers are 100% consistent.",
+        "Add a clean professional headshot without the '#OPENTOWORK' ring if you want a sleeker executive look (optional).",
+        "Make sure your GDG DSA Lead role dates (ended Aug 2026) reflect any current 3rd-year activities."
+      ],
+      "veteran_tech_expert": [
+        "Trim the 80-skill list aggressively to ~20 core engineering skills—80 skills with 'Asynchronus' misspelled looks like keyword stuffing.",
+        "Drop 'Max CF 1077' from the headline; a 1077 Codeforces rating is below specialist and detracts from your much stronger NovaCPP and SpaceFit credentials.",
+        "Ensure metric consistency across headline and project descriptions."
+      ],
+      "priority_top_5": [
+        "Trim Skills from 80 down to ~20 core competencies, fix the 'Asynchronus' typo, and pin C++, React, and TypeScript at the top.",
+        "Remove 'Max CF 1077' from your headline so your stronger NovaCPP and SpaceFit credentials lead.",
+        "Reconcile the '2k+ npm downloads' (headline) vs '1,500+ npm downloads' (project description) figure.",
+        "Move your NPTEL certifications and Code Conqueror 3rd Rank into Licenses & Certifications and Honors & Awards.",
+        "Add your 12th/10th school education or CGPA in Education for completeness."
+      ]
+    }
+  },
+  {
+    "rank": 2,
+    "name": "Rhythm Surana",
+    "branch": "ENTC",
+    "roll_number": "DE24299",
+    "vertical": "All of the above",
+    "year": "3rd",
+    "linkedin_url": "https://www.linkedin.com/in/rhythmsurana",
+    "treat_statement": "Because it actually sounds like a human wrote it. From coding AI models from scratch to running GDG & E-Cell events, every section has real stories and visuals instead of copy-pasted LinkedIn jargon. Plus, balancing all of this with 3rd year ENTC definitely deserves a treat.",
+    "status": "evaluated",
+    "final_score": 6.8,
+    "persona_scores": {
+      "tech_newbie": 7.1,
+      "normal_college_student": 7.4,
+      "new_to_professional_life": 7.0,
+      "veteran_tech_expert": 5.5
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 8,
+        "average": 8.5,
+        "visibility": "visible",
+        "evidence": "Real candid stage photo speaking into a microphone with glasses against a dark background; clear, engaging, well-lit face."
+      },
+      "banner_image": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.0,
+        "visibility": "visible",
+        "evidence": "Custom dark developer-desk banner with name, stack ('GenAI • Data Science • Backend Architecture'), GDGoC & E-Cell roles, and email; clean layout and readable typography."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Specific headline; structured About with 'WHAT I DO', 'WHO I HELP AND RESULTS I DELIVER', 'What I'm Looking For', and email CTA, quantifying 80% time reduction at IMC. Original long-form post 2mo ago (208 reactions, 12 comments) + repost 3mo ago."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech E&C (2024–2028, 1st Year 9.6 CGPA, Current 8.7 CGPA, activities) and St. Paul Higher Secondary School (12th 93%, 10th 95%); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 6,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Rich Experience: GDGoC Co-Head, E-Cell PR Co-Lead, IET Admission Cell Assistant, GDG Indore Design Team, IT Intern at Indore Municipal Corporation (4 mos). Projects has only 1 generic entry ('Checkout My GitHub Profile :' link) with no individual project descriptions/tech stacks."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "500+ connections, 2,781 followers; very high engagement (208 reactions, 12 comments), though last post was 2 months ago."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "27 skills listed (top: Scikit-Learn [1 endorsement], Streamlit [1 endorsement]); Volunteering (2), Honors & awards (1), Test scores (4); Licenses & certifications absent."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Rhythm's stage photo with a mic and custom dark banner look super impressive and authoritative! His About section is super clear and easy to follow.",
+      "normal_college_student": "Massive profile for a 3rd-year: 2,781 followers, 9.6/8.7 CGPA, IMC internship, and Co-Head of GDGoC. Only surprise is no Featured section and no individual projects listed.",
+      "new_to_professional_life": "Very strong resume-style profile with an actual internship, measurable 80% time reduction claim, and leadership roles. Adding individual project breakdowns and a Featured section would make it top-tier.",
+      "veteran_tech_expert": "Strong real-world internship and leadership, but for a 3rd-year claiming GenAI/ML/FastAPI, having zero individual projects in the Projects section (just a 'Checkout My GitHub Profile' placeholder) and no Featured architecture/demo links is a noticeable miss."
+    },
+    "strengths": [
+      "Engaging stage-speaking profile photo and crisp custom banner with contact info",
+      "Structured, impact-driven About section with quantifiable internship results (80% time reduction at IMC)",
+      "Extensive experience (IMC IT Intern, GDGoC Co-Head, E-Cell PR Co-Lead) and strong academics (8.7 CGPA)"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Add a Featured section pinning your 208-reaction Tech Unleash post, GitHub profile, and best demo.",
+        "Post more regularly (once every 2–3 weeks) since your last post was 2 months ago.",
+        "Fix minor capitalization ('Genai' -> 'GenAI') in your headline."
+      ],
+      "normal_college_student": [
+        "Replace the single 'Checkout My GitHub Profile :' placeholder in Projects with 3–4 individual GenAI/FastAPI/ML projects.",
+        "Add any technical certifications (Cloud, ML, Hackathon wins) to Licenses & Certifications.",
+        "Get more peer/mentor endorsements on core skills like FastAPI, Python, and GenAI."
+      ],
+      "new_to_professional_life": [
+        "Document each project with problem statement, tech stack (FastAPI, Scikit-Learn, etc.), measurable outcome, and direct repo/live link.",
+        "Clarify '@KraftCreation' mentioned in your headline—if it was an internship, ensure it is listed in Experience or remove it from the headline.",
+        "Share short technical breakdowns of your IMC internship or FastAPI work to maintain visibility with recruiters."
+      ],
+      "veteran_tech_expert": [
+        "A 'Checkout My GitHub Profile' entry in Projects looks lazy—replace it with 3 deep technical project entries showing architecture, trade-offs, and metrics.",
+        "Put 2–3 live demos or GitHub repos in Featured so hiring managers don't have to hunt for your code.",
+        "Publish original technical posts on GenAI/FastAPI architecture rather than only event-recap posts."
+      ],
+      "priority_top_5": [
+        "Replace the generic 'Checkout My GitHub Profile' entry in Projects with 3–4 detailed individual project entries (tech stack, metrics, repo links).",
+        "Create a Featured section with your top GitHub repos, live demos, and 208-reaction Tech Unleash post.",
+        "List '@KraftCreation' in Experience (since it's in your headline) or remove it from the headline.",
+        "Post original technical content at least every 2–3 weeks to stay active (last post was 2 months ago).",
+        "Fix 'Genai' capitalization in headline and add technical certifications if available."
+      ]
+    }
+  },
+  {
+    "rank": 3,
+    "name": "suwaaq kothari",
+    "branch": "CSBS",
+    "roll_number": "DE24784",
+    "vertical": "Creatives",
+    "year": "3rd",
+    "linkedin_url": "https://www.linkedin.com/in/suwaaq-kothari-b0b76b32a",
+    "treat_statement": "idk, lol",
+    "status": "evaluated",
+    "final_score": 3.4,
+    "persona_scores": {
+      "tech_newbie": 3.7,
+      "normal_college_student": 3.8,
+      "new_to_professional_life": 3.5,
+      "veteran_tech_expert": 2.7
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Real outdoor portrait wearing glasses and a light collared shirt against a wooden wall and greenery; clear face, natural lighting, smiling."
+      },
+      "banner_image": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn grey-blue geometric banner (not customized)."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 5,
+        "average": 5.0,
+        "visibility": "visible",
+        "evidence": "Short headline ('IET DAVV 28' | Aspiring Blockchain and AI/ML Developer'). About section is absent. Older technical/cert posts (3mo ago Anthropic/OpenAI PDFs, 8mo ago Technex 36-hr hackathon blockchain project; 9–19 reactions)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 5,
+        "average": 5.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore — 'Computer science, Computer Science' (2024–2028) with official logo. No degree ('B.Tech'), grades, or school education."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 5,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 5.0,
+        "visibility": "visible",
+        "evidence": "Experience: GDG On Campus IET-DAVV (1 yr 10 mos: Blockchain Lead, Co-Lead Creatives, Member Production/Video Editing). Projects section is absent (despite building a Technex hackathon blockchain project)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 4,
+        "normal_college_student": 4,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 3,
+        "average": 3.8,
+        "visibility": "visible",
+        "evidence": "500+ connections, 575 followers; infrequent posting (last post 3 months ago, 9–19 reactions)."
+      },
+      "skills_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Skills section and Licenses & certifications section are completely absent (even though Anthropic & OpenAI certs were posted)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Suwaaq has a really friendly, natural portrait and 575 followers! However, with a default grey banner and no About section, it's hard to get to know him.",
+      "normal_college_student": "For a 3rd-year who's Blockchain Lead & Creatives Co-Lead at GDG and did a 36-hour Technex hackathon, leaving out About, Skills, Projects, and Featured is a huge missed opportunity.",
+      "new_to_professional_life": "Good leadership progression at GDG, but as a 3rd-year student preparing for placements/internships, having no Skills, no Projects, no About, and no posts in 3 months is a serious gap.",
+      "veteran_tech_expert": "3rd-year claiming 'Blockchain and AI/ML Developer' with zero listed skills, zero projects, no GitHub links, no About, and a default banner. The Technex hackathon and Anthropic certs are wasted sitting only in old feed posts."
+    },
+    "strengths": [
+      "Friendly, well-lit portrait and 500+ connections (575 followers)",
+      "Multi-role GDG progression over 1 yr 10 mos (Production Member -> Creatives Co-Lead -> Blockchain Lead)",
+      "Genuine hackathon & AI/Blockchain interest (Technex 36-hour hackathon, Anthropic/OpenAI certs)"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the default LinkedIn grey-blue banner with a custom 1584x396 banner showing your Blockchain/AI/Creatives identity.",
+        "Write a clear 3-paragraph About section introducing your 3rd-year CSBS focus, GDG leadership, and career goals.",
+        "Fix 'Computer science, Computer Science' in Education to 'B.Tech in Computer Science & Business Systems'."
+      ],
+      "normal_college_student": [
+        "Add your Technex 36-hour Decentralized Renewable Energy Marketplace project to a new Projects section.",
+        "Add your Anthropic Claude Code/MCP and OpenAI certificates to Licenses & Certifications.",
+        "Pin your Technex project and best GDG/cert posts in a new Featured section."
+      ],
+      "new_to_professional_life": [
+        "Add a Skills section with 12–15 core skills (Solidity/Blockchain, Python, AI/ML, Video Editing, Leadership).",
+        "Add 2–3 bullet points under GDG Blockchain Lead and Creatives Co-Lead detailing workshops, projects, or team size.",
+        "Resume posting at least 2x/month—being silent for 3 months hurts visibility."
+      ],
+      "veteran_tech_expert": [
+        "For a 3rd-year CSBS student, a profile without a GitHub link, live projects, or listed technical skills won't pass internship screening—add 2–3 repos immediately.",
+        "Replace 'Aspiring' in your headline with concrete roles/stack ('Blockchain Lead @GDGoC | Solidity · Python · AI/ML').",
+        "Add measurable impact to your Technex hackathon project (architecture, smart contracts, outcome)."
+      ],
+      "priority_top_5": [
+        "Add a Projects section (starting with your Technex Decentralized Renewable Energy Marketplace) with GitHub links.",
+        "Add a Skills section (Blockchain, Python, AI/ML, Creatives) and log your Anthropic/OpenAI certs in Licenses & Certifications.",
+        "Replace the default banner with a custom 1584x396 banner and write a 3-paragraph About section.",
+        "Create a Featured section with your GitHub, Technex project, and Anthropic/OpenAI certs.",
+        "Add bullet points under your GDG roles, fix Education degree/branch, and post consistently."
+      ]
+    }
+  }
+]

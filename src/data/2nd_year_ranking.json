@@ -1,0 +1,1583 @@
+[
+  {
+    "rank": 1,
+    "name": "Parv Jain",
+    "branch": "IT",
+    "roll_number": "25I3143/DE25566",
+    "vertical": "Technical",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/parvjain2006",
+    "treat_statement": "I am a full stack developer aiming to build smart and sustainable systems that helps people be better, efficient and more productive. Beside that I am a curious person who likes to learn things from the first principles and implement my ideas to reality.",
+    "status": "evaluated",
+    "final_score": 7.6,
+    "persona_scores": {
+      "tech_newbie": 7.8,
+      "normal_college_student": 8.1,
+      "new_to_professional_life": 7.7,
+      "veteran_tech_expert": 6.9
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "Real outdoor half-body photo leaning on a white railing against greenery; friendly smile and good daylight, though face is relatively small in frame due to distance."
+      },
+      "banner_image": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.2,
+        "visibility": "visible",
+        "evidence": "Custom dark-blue/gold graphic banner with his photo and multiple taglines ('BUILDING FOR THE FUTURE', 'FULL STACK DEVELOPER • AI/ML ENGINEER', 'IET DAVV'); shows effort but visually busy/cluttered with many text blocks."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Headline: 'Full-Stack Developer | Technical Lead GDGoC | Startup Lead E-cell'. About present (minor spacing before periods). Multiple original technical & community posts (e.g., 1w ago on Saathi TOCTOU/PostgreSQL concurrency with 63 reactions, 16 comments; Hack'Vento 2k26; FlutterFlow quiz)."
+      },
+      "featured_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Present with 3 featured posts: Saathi Hack4Hack concurrency post, WTM Indore IWD 2026 post, and FlutterFlow FFDG Indore 1st rank quiz post. Would be stronger with direct GitHub/live project links."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech IT (Aug 2025–Aug 2029) and NMIMS Indore BTech CE (Jul–Aug 2025), both with official logos. Missing grades/CGPA or school info."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 8.0,
+        "visibility": "visible",
+        "evidence": "Experience: E-Cell IET DAVV (Startup Lead) and GDG On Campus IET-DAVV (Technical Lead, formerly AI ML Lead). Projects: 'Saathi Race Proof Teams' (Nov 2026–Present) with detailed problem/solution/architecture/impact. Strong for 2nd year, though only 1 project and no external internships yet."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.5,
+        "visibility": "visible",
+        "evidence": "500+ connections, 1,032 followers; posts every few weeks/months (most recent 1w ago), strong engagement (11–123 reactions, 3–16 comments per post)."
+      },
+      "skills_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "54 skills listed (top: Distributed Systems, Flutter, FlutterFlow); 2 certifications (Hack4Hack Full Stack Challenge, FlutterFlow FFDG Indore). No visible endorsements."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Parv's profile feels energetic and impressive! Even though the banner has a lot of text, the custom design, smiling photo, and active posts make him look very passionate and approachable.",
+      "normal_college_student": "For a second-year student, Parv is way ahead of the curve—leading GDGoC and E-Cell, posting about real concurrency bugs, and pulling over 1,000 followers. Definitely a benchmark peer profile.",
+      "new_to_professional_life": "Solid early proof of work with a detailed PostgreSQL concurrency project and consistent leadership progression. Tightening the banner clutter and adding direct GitHub links would make this recruiter-ready.",
+      "veteran_tech_expert": "Refreshing to see a second-year writing about TOCTOU and PostgreSQL concurrency instead of generic AI buzzwords. However, the banner is over-stuffed, there's only one listed project without a repo link, and 54 skills without endorsements reads slightly padded."
+    },
+    "strengths": [
+      "Original technical writing (e.g., PostgreSQL TOCTOU concurrency post with 63 reactions and 16 comments)",
+      "Clear leadership progression in GDGoC (AI/ML Lead -> Technical Lead) and E-Cell (Team Member -> Startup Lead)",
+      "Well-documented 'Saathi Race Proof Teams' project with architecture and impact details"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Crop the profile picture closer to your face so your expression is immediately clear in small thumbnail views.",
+        "Simplify the banner by removing 2–3 overlapping text blocks so it feels calmer and easier to read at a glance.",
+        "Fix the extra spaces before periods in your About section for cleaner readability."
+      ],
+      "normal_college_student": [
+        "Add your 12th/10th school education or current CGPA in the Education section for completeness.",
+        "Add 1–2 more college/hackathon projects to the Projects section alongside Saathi.",
+        "Ask hackathon teammates or GDGoC peers to endorse your top 3 skills (Flutter, Distributed Systems, Full-Stack)."
+      ],
+      "new_to_professional_life": [
+        "Include direct GitHub repository or live demo links in both your Featured section and the Saathi project entry.",
+        "Expand the E-Cell Startup Lead role with 2–3 bullet points of measurable outcomes (events run, startups mentored).",
+        "Replace the broad 'Creating Technology for the upliftment of every living being' line in About with your target internship/role focus."
+      ],
+      "veteran_tech_expert": [
+        "Trim the 54-skill list down to ~15–20 core skills you can genuinely defend in a technical interview (avoid listing tools you only touched once).",
+        "Remove the 'BUILT, NOT BORN' / quote clutter from the 1584x396 banner and stick to name, primary stack, and one link.",
+        "Link your GitHub profile and individual project repositories in Featured so hiring managers can inspect code quality directly."
+      ],
+      "priority_top_5": [
+        "Declutter the custom banner to show only your name, core stack, and a single crisp tagline.",
+        "Add direct GitHub repo and live demo links to the Featured section and Saathi project.",
+        "Trim skills from 54 to ~15–20 core competencies and get peer endorsements on your top 3.",
+        "Crop the profile photo closer to your face and shoulders for better thumbnail clarity.",
+        "Polish About section punctuation and add quantifiable bullet points under E-Cell Startup Lead."
+      ]
+    }
+  },
+  {
+    "rank": 2,
+    "name": "Medhavi Maheshwari",
+    "branch": "ENTC",
+    "roll_number": "DE25406",
+    "vertical": "PR",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/medhavimaheshwari",
+    "treat_statement": "I believe my profile deserves this treat because it reflects more than just achievements. It represents curiosity, consistency and the willingness to keep growing. \n\nI am still learning, experimenting and building my journey and that's exactly what makes my profile special. After all, the best profiles aren't just about where you are today, but how consistently you are working towards where you want to be.\n\nAnd I think that deserves a treat😉",
+    "status": "evaluated",
+    "final_score": 7.2,
+    "persona_scores": {
+      "tech_newbie": 7.7,
+      "normal_college_student": 7.8,
+      "new_to_professional_life": 7.2,
+      "veteran_tech_expert": 6.1
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 5.8,
+        "visibility": "visible",
+        "evidence": "Real indoor waist-up photo in a cream top with #OPENTOWORK frame; decent lighting, but face is somewhat small/distant in frame."
+      },
+      "banner_image": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.5,
+        "visibility": "visible",
+        "evidence": "Custom dark navy tech banner with 'MEDHAVI MAHESHWARI', 'Aspiring Software Developer', and icons for Java, DSA, Python, AI, Open Source; clean and sharp."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 8.0,
+        "visibility": "visible",
+        "evidence": "Specific headline (E&TC, Java & DSA, Stanford CIP'26, GSSoC'26, GDG). Detailed 5-paragraph About. Original long-form posts 1mo ago (MP Semiconductor Summit 61 reactions; Tech Unleash PR lead 101 reactions)."
+      },
+      "featured_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Present with 3 Featured Posts (MP Semiconductor Summit'26, Tech Unleash 4.0 PR reflection, Stanford Code in Place 2026 completion)."
+      },
+      "education_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech E&T (Aug 2025–Present) and Carmel Convent Senior Secondary School (Jan 2012–Apr 2023); official logos present. Missing grades/CGPA."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 5,
+        "average": 7.0,
+        "visibility": "visible",
+        "evidence": "Rich Experience (6 roles: GDG PR Lead, NSS Design, E-Cell Marketing, GSSoC 'Contributer' typo, Robotronics Technical). However, Projects section is completely absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 7.2,
+        "visibility": "visible",
+        "evidence": "500+ connections, 1,253 followers; last post 1mo ago (61–101 reactions)."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "18 skills listed (top: Java, Data Structures); Licenses & certifications section is absent (despite Stanford CIP'26 mentioned in headline/Featured)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Medhavi's custom navy banner, 1,253 followers, and Stanford CIP'26 featured post are super impressive! Zooming in on her profile photo will make her face much clearer.",
+      "normal_college_student": "Awesome 2nd-year profile—GDG PR Lead, GSSoC'26, Stanford CIP'26, 18 skills, and 101 reactions on posts. Only big miss is having zero Projects listed.",
+      "new_to_professional_life": "Strong campus leadership and external programs (Stanford CIP, GSSoC). Fixing the 'Contributer' typo, adding her Stanford certificate to Certifications, and documenting 2–3 Java/Python projects will make this recruiter-ready.",
+      "veteran_tech_expert": "Good initiative (Stanford CIP, GSSoC), but for a 2nd-year 'Aspiring Software Developer', having zero entries in Projects, no GitHub links in Featured, and a 'Contributer' typo in Experience is a clear gap."
+    },
+    "strengths": [
+      "Sharp custom dark-navy developer banner and 3 high-engagement Featured posts (up to 101 reactions)",
+      "Diverse experience across GDG PR Lead, GSSoC'26, Robotronics, E-Cell, and NSS (1,253 followers)",
+      "18 relevant skills with Java and Data Structures pinned at the top"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Crop your profile photo closer to your face and shoulders so your smile is clearly visible.",
+        "Fix the spelling typo 'Contributer' -> 'Contributor' under GirlScript Summer of Code.",
+        "Post an update every 2–3 weeks (last post was 1 month ago)."
+      ],
+      "normal_college_student": [
+        "Add 2–3 Java, Python, or GSSoC open-source projects to a new Projects section.",
+        "Add your Stanford Code in Place 2026 certificate to Licenses & Certifications.",
+        "Add your current CGPA and 12th/10th grades in Education if strong."
+      ],
+      "new_to_professional_life": [
+        "Include direct GitHub repo links or PR links from GSSoC'26 in your Featured and Projects sections.",
+        "Add 2–3 measurable bullet points under GDG PR Lead and GSSoC Contributor.",
+        "Consider removing the '#OPENTOWORK' green frame if you're not actively applying right now, or keep it only during internship season."
+      ],
+      "veteran_tech_expert": [
+        "An 'Aspiring Software Developer' in 2nd year must show code: link your GitHub and 2–3 non-trivial projects in Projects & Featured.",
+        "Fix 'Contributer' typo and capitalize 'Electronics and Telecommunication' in Education.",
+        "Write technical posts about what you built in Stanford CIP or GSSoC rather than only event recaps."
+      ],
+      "priority_top_5": [
+        "Add a Projects section with 2–3 Java/Python/GSSoC projects and direct GitHub links.",
+        "Fix the 'Contributer' typo in Experience and add bullet-point outcomes under your roles.",
+        "Add your Stanford Code in Place 2026 certificate to Licenses & Certifications.",
+        "Crop the profile photo closer to your head and shoulders for better visibility.",
+        "Add your GitHub profile link to Featured and post technical updates every 2–3 weeks."
+      ]
+    }
+  },
+  {
+    "rank": 3,
+    "name": "Himanshi Laddha",
+    "branch": "B.design",
+    "roll_number": "DD25010",
+    "vertical": "Design",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/laddha-himanshi",
+    "treat_statement": "Because it communicates clearly and checks most of the boxes provided by the team !",
+    "status": "evaluated",
+    "final_score": 7.1,
+    "persona_scores": {
+      "tech_newbie": 7.5,
+      "normal_college_student": 7.5,
+      "new_to_professional_life": 7.1,
+      "veteran_tech_expert": 6.2
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 4.8,
+        "visibility": "visible",
+        "evidence": "Real full-body indoor photo in a maroon/red jumpsuit inside a modern green/wood interior; face is very small in frame due to full-body distance."
+      },
+      "banner_image": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.5,
+        "visibility": "visible",
+        "evidence": "Custom forest-green and burgundy abstract wavy banner with clean centered serif text 'PROGRESS, NOT PERFECTION.'; stylish, tasteful, and uncluttered."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Strong headline (Product Design @ IET DAVV | BS Data Science @ IIT Madras | Design Lead @ GDG). Well-written 5-paragraph About. Original long-form posts (1mo ago Tech Unleash 4.0; Featured UDAAN '26 brochure with 80 reactions, 4 comments)."
+      },
+      "featured_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Present with 2 Featured posts (UDAAN '26 orientation & brochure; WTM Indore volunteer designer)."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "3 educations including IET DAVV Indore Bachelor of Design (Product Design) and IIT Madras BS Data Science; official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.2,
+        "visibility": "visible",
+        "evidence": "Experience: GDG Design Team Lead (1 yr, with bullet points) and NSS Member (10 mos). Projects section is absent (despite Product Design major and Tech Sprint Hackathon 1st Runner-Up)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "500+ connections, 537 followers; last post 1mo ago, strong engagement (80 reactions, 4 comments on featured post)."
+      },
+      "skills_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "18 skills listed (top: Product Design, Figma); 1 certification (AutoCAD Electrical); 4 Honors & awards (Udaan 2026, Tech Sprint Hackathon 1st Runner-Up at SRM)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Himanshi's banner and color palette look like a real designer's portfolio! Her About section is super thoughtful, though her face is tiny in the full-body profile photo.",
+      "normal_college_student": "Dual degree (Product Design + IIT Madras BS Data Science), GDG Design Lead, SRM Hackathon Runner-Up, 537 followers—very impressive! Just needs her design projects in the Projects section.",
+      "new_to_professional_life": "Strongest design-lead narrative so far, with bulleted experience, 4 awards, and 18 relevant skills. Adding a dedicated Projects section with Figma/Behance portfolio links is the main missing piece.",
+      "veteran_tech_expert": "Great dual-discipline positioning (Design + Data Science) and solid leadership. However, a full-body photo where you can't see her face and zero entries in Projects (no Figma case studies or data notebooks linked) leaves proof-of-work incomplete."
+    },
+    "strengths": [
+      "Tasteful, designer-grade custom banner and cohesive 5-paragraph About section",
+      "Strong credentials: Product Design @ IET DAVV + BS Data Science @ IIT Madras, GDG Design Lead (with bullets), 4 Honors & awards",
+      "Active Featured section (80 reactions on UDAAN '26 brochure) and 18 relevant skills"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the distant full-body profile photo with a clear head-and-shoulders portrait so visitors can recognize your face.",
+        "Post a quick design or Data Science update every 2–3 weeks (last post was 1 month ago).",
+        "Add a direct portfolio link (Behance/Figma/Notion) in Featured."
+      ],
+      "normal_college_student": [
+        "Add 2–3 Product Design / UI-UX case studies and your Tech Sprint Hackathon project to the Projects section.",
+        "Add your IIT Madras Data Science coursework or certificates as you complete them.",
+        "Fix minor capitalization ('BS Data science' -> 'BS Data Science') in Education."
+      ],
+      "new_to_professional_life": [
+        "Include clickable Figma, Behance, or GitHub links in both Projects and Featured so hiring managers can review your craft directly.",
+        "Quantify your GDG Design Team Lead impact (e.g., number of event creatives, team members mentored).",
+        "Add a Data Science/Python skill alongside Product Design and Figma to reflect your IIT Madras degree."
+      ],
+      "veteran_tech_expert": [
+        "For a Product Design Lead, not having a portfolio link or case studies in Projects is a major gap—ship 2–3 structured case studies with problem/process/outcome.",
+        "Switch from a full-body lifestyle photo to a sharp portrait.",
+        "Show how your IIT Madras Data Science skills intersect with Product Design in at least one project."
+      ],
+      "priority_top_5": [
+        "Replace the full-body profile photo with a clear head-and-shoulders portrait.",
+        "Add a Projects section with 2–3 Product Design case studies and your Tech Sprint Hackathon project (with Figma/Behance/GitHub links).",
+        "Add a direct portfolio link to your Featured section.",
+        "Quantify your GDG Design Team Lead bullet points and fix 'BS Data science' capitalization.",
+        "Post design/data breakdowns every 2–3 weeks to stay consistently visible."
+      ]
+    }
+  },
+  {
+    "rank": 4,
+    "name": "Tanmay Jain",
+    "branch": "EI",
+    "roll_number": "DE25302",
+    "vertical": "Social Media",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/tanmayjain2911",
+    "treat_statement": ".",
+    "status": "evaluated",
+    "final_score": 6.2,
+    "persona_scores": {
+      "tech_newbie": 6.8,
+      "normal_college_student": 6.8,
+      "new_to_professional_life": 6.5,
+      "veteran_tech_expert": 4.7
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 8,
+        "average": 8.8,
+        "visibility": "visible",
+        "evidence": "Real studio portrait wearing glasses and a black polo shirt with arms crossed against a clean neutral grey background; sharp focus, clear face, even lighting."
+      },
+      "banner_image": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Custom minimalist light-grey desk/wall photo with laptop and two potted plants; clean, no text."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 7.2,
+        "visibility": "visible",
+        "evidence": "Keyword-rich headline (Digital Marketing, Social Media Strategy, Brand Building, E&I). 6-section structured About with CTA. Active 4w–1mo ago (1 repost of DevFest, 1 original Social Media Lead appointment post)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.0,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore Electronics and instrumentation engineering (Aug 2025–Aug 2029, official logo) and Sanskruti school (grey default logo)."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 5,
+        "average": 7.0,
+        "visibility": "visible",
+        "evidence": "5 Experience roles across GDG Cloud Indore, GDG Indore (Marketing/Comms Co-Lead & Tech/Production Co-Lead), GDGoC IET-DAVV (Social Media Lead), and The PoArt Club (Tech & Data). Projects section is absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "500+ connections, 739 followers; active 4w–1mo ago (repost + original post)."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 5,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "16 skills listed (top: Public Relations, Community Management); Licenses & certifications section is absent."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Tanmay's studio portrait looks like a real marketing pro, and his About section is super well-organized! Adding a Featured section will make it even better.",
+      "normal_college_student": "5 leadership/community roles across GDG Indore, GDG Cloud, GDGoC, and PoArt Club, plus 739 followers—awesome 2nd-year community presence. Just needs Projects, Featured, and role metrics.",
+      "new_to_professional_life": "Very strong marketing/community positioning and studio headshot. To stand out to agencies or startups, he needs Featured campaign case studies, bulleted metrics under his 5 roles, and a tighter headline.",
+      "veteran_tech_expert": "Sharp portrait and real community leadership, but the headline is buzzword-heavy ('Digital Marketing | Social Media Strategy | Brand Building | Content Strategy | Community Building | Technology Enthusiast'), there are zero Projects, and zero metrics under Experience."
+    },
+    "strengths": [
+      "Studio-quality portrait and structured 6-section About",
+      "Extensive 2nd-year community leadership across GDG Indore, GDG Cloud Indore, GDGoC IET-DAVV, and The PoArt Club",
+      "500+ connections (739 followers) and 16 aligned skills"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Pin your GDG Social Media Lead post and best campaign work in a new Featured section.",
+        "Trim your headline to 3–4 crisp phrases (remove 'Technology Enthusiast' and overlapping strategy terms).",
+        "Post original social-media/community insights every 2 weeks."
+      ],
+      "normal_college_student": [
+        "Add 2–3 bullet points with metrics (reach, follower growth, event attendees) under your GDG Indore and GDGoC roles.",
+        "Add 2–3 campaign case studies or 'Tech & Data' projects to a new Projects section.",
+        "Add any digital marketing or analytics certifications to Licenses & Certifications."
+      ],
+      "new_to_professional_life": [
+        "Include clickable links to campaign decks, analytics reports, or GDG social pages in Featured.",
+        "Swap the generic potted-plant desk banner for a custom banner featuring your name and Marketing/Community Lead focus.",
+        "Ensure 'Tech and Data at The PoArt Club' has concrete technical/data tools listed."
+      ],
+      "veteran_tech_expert": [
+        "Avoid buzzword-stacking in your headline—lead with your actual titles ('Social Media Lead @ GDGoC | Marketing Co-Lead @ GDG Indore | E&I @ IET-DAVV').",
+        "Back up 'Social Media Strategy & Brand Building' with measurable numbers (e.g., grew X by Y%, drove Z registrations).",
+        "Add B.Tech degree and capitalize 'Electronics and Instrumentation Engineering' in Education."
+      ],
+      "priority_top_5": [
+        "Add measurable bullet-point outcomes under your 5 Experience roles (reach, growth, event turnout).",
+        "Create a Featured section with your top campaign case studies and GDG posts.",
+        "Add a Projects section showcasing 2–3 marketing campaigns or Tech/Data projects.",
+        "De-duplicate and tighten your buzzword-heavy headline to lead with your GDG titles.",
+        "Add relevant marketing/analytics certifications and upgrade the generic banner to a custom branded one."
+      ]
+    }
+  },
+  {
+    "rank": 5,
+    "name": "Neha Soni",
+    "branch": "CSBS",
+    "roll_number": "25B3035",
+    "vertical": "Design",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/neha-soni-988a4037a",
+    "treat_statement": "My linkedIn profile clearly communicates my expertise and target roles through an optimised headline and a structured summary of my experience to anyone viewing my profile. I think its relevant and am looking forward to make it more better.",
+    "status": "evaluated",
+    "final_score": 5.5,
+    "persona_scores": {
+      "tech_newbie": 6.2,
+      "normal_college_student": 6.0,
+      "new_to_professional_life": 5.5,
+      "veteran_tech_expert": 4.5
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Real outdoor portrait in a navy shirt with arms crossed against large green tropical leaves; natural daylight, clear face."
+      },
+      "banner_image": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Custom minimalist light-grey desk/wall photo with laptop and two potted plants; clean, no text."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 5,
+        "average": 5.5,
+        "visibility": "visible",
+        "evidence": "Specific headline (Tech Undergrad, Design Co-Lead @GDGoC). About section is absent (contradicts treat statement!). Original posts 1mo and 2mo ago (Tech Unleash 4.0 organizing 73 reactions; Design Co-Lead 30 reactions)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech CSBS (2025–Present) and Chameli Devi Public School (2024); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 4.8,
+        "visibility": "visible",
+        "evidence": "Experience: GDG On Campus IET-DAVV (1 yr 1 mo: Design Co-Lead Sep 2026–Present; Design Team Member Nov 2025–Present), no descriptions. Projects section is absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "686 followers (connections count not visible); last posted 1mo ago (30–73 reactions, 2–5 comments)."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "12 skills listed (top: C++, Python); 2 certifications (OpenAI AI Foundations Jul 2026, TCS iON Career Edge Jun 2026); 1 Honor (Discipline Incharge 2024)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Neha has a great outdoor portrait, a clean desk banner, and 686 followers! Writing an About section and adding a Featured post will make her profile feel much more personal.",
+      "normal_college_student": "Design Co-Lead at GDGoC, 12 skills (C++, Python), OpenAI & TCS iON certs, and 73 reactions on Tech Unleash—solid 2nd-year profile. Just missing About, Projects, Featured, and role descriptions.",
+      "new_to_professional_life": "Good leadership progression and relevant certifications, but having no About section, no Projects, and no bullet points under Design Co-Lead is a clear gap for a 2nd-year.",
+      "veteran_tech_expert": "For a 2nd-year CSBS student and Design Co-Lead, having no About section, zero Projects, no Featured portfolio/GitHub, and empty role descriptions leaves both her design and CS skills unproven."
+    },
+    "strengths": [
+      "Clean, confident outdoor portrait and 686 followers",
+      "1+ year progression at GDGoC (Design Team Member -> Design Co-Lead) and 73 reactions on Tech Unleash post",
+      "12 skills (C++, Python) + OpenAI & TCS iON certifications"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Write a clear 3-paragraph About section introducing your 2nd-year CSBS journey, Design Co-Lead role, and goals.",
+        "Pin your Tech Unleash 4.0 organizing post and Design Co-Lead post in a new Featured section.",
+        "Remove 'Tech Enthusiast' filler from your headline and replace it with 'CSBS' or 'UI/UX & Python'."
+      ],
+      "normal_college_student": [
+        "Add 2–3 bullet points under your GDG Design Co-Lead and Design Team Member roles.",
+        "Add 2–3 design case studies (Figma/Behance) or CSBS coding projects to a new Projects section.",
+        "Post an update every 2–3 weeks so your feed stays active."
+      ],
+      "new_to_professional_life": [
+        "Link your Behance/Figma design portfolio or GitHub profile in Featured.",
+        "Add Figma / UI-UX Design skills near the top alongside C++ and Python to match your Design Co-Lead role.",
+        "Quantify your Design Co-Lead impact (events designed, team size, Tech Unleash branding)."
+      ],
+      "veteran_tech_expert": [
+        "A 2nd-year Design Co-Lead needs visible proof of craft—ship 2–3 design case studies or frontend/Python projects with clickable links.",
+        "Don't leave About empty—write a crisp, zero-fluff summary.",
+        "Include metrics under Experience."
+      ],
+      "priority_top_5": [
+        "Write a 3-paragraph About section.",
+        "Add a Projects section with 2–3 design case studies (Figma/Behance) or CSBS coding projects with links.",
+        "Create a Featured section pinning your Tech Unleash post and design portfolio / GitHub.",
+        "Add 2–3 bullet points with metrics under your GDG Design Co-Lead role.",
+        "Replace 'Tech Enthusiast' in your headline with specific skills and post every 2–3 weeks."
+      ]
+    }
+  },
+  {
+    "rank": 6,
+    "name": "Vansh Abroal",
+    "branch": "CSBS",
+    "roll_number": "25B3166",
+    "vertical": "Technical",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/vansh-a-00a5152b3",
+    "treat_statement": "Whyy nottt 😌",
+    "status": "evaluated",
+    "final_score": 5.3,
+    "persona_scores": {
+      "tech_newbie": 5.5,
+      "normal_college_student": 5.9,
+      "new_to_professional_life": 5.7,
+      "veteran_tech_expert": 4.2
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 8,
+        "average": 8.8,
+        "visibility": "visible",
+        "evidence": "Real formal headshot wearing a dark navy suit, white shirt, and red tie against a softly blurred indoor/office background; clear face, sharp focus, studio-like lighting."
+      },
+      "banner_image": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn grey-blue geometric banner (not customized)."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Specific headline ('AI/ML Builder | Technical Co-Lead, GDG | Google Gemini Student Ambassador | Python · NLP · RAG', minor spacing '8789|'). Detailed 6-paragraph About naming 5 projects and internship CTA. Original posts 1mo and 2mo ago (62 reactions, 5 comments)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "6 educations including IET DAVV Indore BTech CS & Business Systems (Aug 2025–2029, split across two entries); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 7,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 5,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Experience: GDG Technical Co-Lead (1 yr 3 mos), Google Gemini Student Ambassador (8 mos), GPIR Cell Coordinator (1 yr), Intern at Scaler School of Technology (7 mos, typos 'Banglore'/'Scalar'). Dedicated Projects section is absent (5 projects only mentioned as text in About)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "3,101 followers (connections count not visible); posts roughly monthly (1mo ago, 2mo ago), 62 reactions / 5 comments on latest post."
+      },
+      "skills_section": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 5.2,
+        "visibility": "visible",
+        "evidence": "21 skills listed (top: Event Planning, Leadership—not technical AI/ML skills despite headline); Licenses & certifications section is absent (despite 'Certified in AI & Digital Marketing' in headline)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Vansh's suit-and-tie headshot looks super sharp and professional, and 3,101 followers is huge! Replacing the default grey banner and adding a Featured section would make it look complete.",
+      "normal_college_student": "Impressive 2nd-year resume—GDG Technical Co-Lead, Gemini Ambassador, and a Scaler internship. Just weird that there's no banner, no Featured section, and all 5 projects are buried in the About text.",
+      "new_to_professional_life": "Strong leadership and internship credentials, but the execution has gaps: default banner, 'Scalar'/'Banglore' typos, top skills showing Event Planning instead of Python/NLP/RAG, and no clickable project links.",
+      "veteran_tech_expert": "Headline claims AI/ML, Python, NLP, RAG, yet top skills are Event Planning & Leadership, there's no Featured section, zero entries in Projects, no GitHub links, and typos like 'Scalar school of technology'. Needs verifiable technical artifacts."
+    },
+    "strengths": [
+      "Studio-quality formal suit-and-tie headshot",
+      "Strong 2nd-year experience (GDG Technical Co-Lead, Google Gemini Student Ambassador, Scaler internship)",
+      "Detailed About section with 3,101 followers"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the default LinkedIn grey-blue banner with a custom 1584x396 AI/ML-themed banner.",
+        "Fix the spacing around '8789|' in your headline and typos like 'Scalar'/'Banglore' in Experience.",
+        "Merge the duplicate IET DAVV BTech entries in Education into one clean 'B.Tech in CSBS' entry."
+      ],
+      "normal_college_student": [
+        "Move the 5 projects listed in About (Swasth AI, WellWise, MeghDrishti, etc.) into the dedicated Projects section.",
+        "Add your AI & Digital Marketing certificates (mentioned in headline) to Licenses & Certifications.",
+        "Create a Featured section with your best project demos and GDG Technical Co-Lead post."
+      ],
+      "new_to_professional_life": [
+        "Reorder your pinned top skills so Python, NLP, RAG, and Machine Learning appear first instead of Event Planning.",
+        "Add bullet-point metrics under your Scaler internship and GDG Technical Co-Lead role.",
+        "Post technical demos or NLP/RAG learnings at least 2x/month rather than once a month."
+      ],
+      "veteran_tech_expert": [
+        "Attach direct GitHub repo or live demo links for Swasth AI, WellWise, and MeghDrishti—listing project names in prose without code links doesn't pass technical vetting.",
+        "Fix 'Scalar school of technology' and 'Banglore' spelling errors immediately.",
+        "Substantiate 'Certified in AI' in the structured Licenses & Certifications section or remove it from the headline."
+      ],
+      "priority_top_5": [
+        "Replace the default LinkedIn banner with a custom 1584x396 AI/ML banner.",
+        "Create a Projects section for Swasth AI, WellWise, MeghDrishti, and Campus Compass with GitHub/live links.",
+        "Create a Featured section pinning your top AI/ML project demos and GDG posts.",
+        "Reorder top Skills to Python, NLP, RAG, and ML (instead of Event Planning) and add your certifications.",
+        "Fix typos ('Scalar', 'Banglore', '8789|') and merge duplicate IET DAVV Education entries."
+      ]
+    }
+  },
+  {
+    "rank": 7,
+    "name": "Vansh Kewate",
+    "branch": "EI",
+    "roll_number": "25E3070/DE25307",
+    "vertical": "Technical",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/vansh-kewate-548740374",
+    "treat_statement": "As an Electronics & Instrumentation student at IET DAVV, I'm exploring both hardware and software and learning how to bring them together. Being a Technical Team Member at GDG On Campus IET DAVV has given me opportunities to contribute to the tech community. I've also completed eLSI Robotics Sprint I by IIT Bombay and continuously work on improving my C++, DSA, and development skills. Along the way, I've shared posts about the hackathons I've participated in, showcasing my experiences and learnings. With around 650 connections and followers, I enjoy sharing what I learn, connecting with new people, and growing alongside the tech community.",
+    "status": "evaluated",
+    "final_score": 5.2,
+    "persona_scores": {
+      "tech_newbie": 6.0,
+      "normal_college_student": 5.8,
+      "new_to_professional_life": 5.1,
+      "veteran_tech_expert": 3.9
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Real outdoor/event photo in a dark t-shirt giving thumbs up in front of a 'TECH UNLEASH 4.0' banner; natural lighting, clear face, slightly casual."
+      },
+      "banner_image": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 5.8,
+        "visibility": "visible",
+        "evidence": "Custom rustic horizontal wooden-planks texture banner; clean and simple, though generic and unrelated to tech/engineering."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.2,
+        "visibility": "visible",
+        "evidence": "Specific headline (Aspiring Software Engineer | C++ & DSA | Web Dev | E&I | GDG Tech Member). Short 1-paragraph About + Top skills line. 2 original posts (1mo ago Tech Unleash 3.0->4.0 volunteer 39 reactions/10 comments; 4mo ago Techfest IITB)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.5,
+        "visibility": "visible",
+        "evidence": "3 educations including IET DAVV Indore BTech E&I (Aug 2025–2029) and SDPS International School (81.2%); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 5.2,
+        "visibility": "visible",
+        "evidence": "Experience: GDG Technical Team Member (5 mos), NSS Technical Team Member (4 mos), GDG Design Team Member (6 mos), no descriptions. Projects section is absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.2,
+        "visibility": "visible",
+        "evidence": "500+ connections, 651 followers; posted 1mo and 4mo ago (39 reactions, 10 comments on latest)."
+      },
+      "skills_section": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 4.8,
+        "visibility": "visible",
+        "evidence": "3 skills listed (top: CSS, HTML); 2 certifications (e-Yantra IIT Bombay, Hackvento GDG)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Vansh has a friendly Tech Unleash event photo, 651 followers, and an IIT Bombay e-Yantra cert! Adding a Featured post and a tech-themed banner would make it look even stronger.",
+      "normal_college_student": "Good 2nd-year base—651 followers, GDG Technical + NSS Technical, e-Yantra IITB, and Hackvento. Missing Projects, Featured, role descriptions, and C++/DSA in Skills.",
+      "new_to_professional_life": "Solid campus involvement and hardware+software curiosity, yet for a 2nd-year claiming C++, DSA, and Web Dev, having zero Projects, only 3 skills (HTML, CSS), and no GitHub link is a gap.",
+      "veteran_tech_expert": "Headline says 'C++ & DSA | Web Development', yet Skills only has 3 items (HTML, CSS), Projects is completely empty, Experience has no bullets, and the wooden-planks banner feels random. Ship and link real projects."
+    },
+    "strengths": [
+      "Strong 500+ network (651 followers) and 3 technical/design campus roles (GDG Tech, NSS Tech, GDG Design)",
+      "IIT Bombay e-Yantra & Hackvento certifications",
+      "Complete Education with official logos"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the generic wooden-planks banner with a clean 1584x396 banner highlighting your E&I + Software/Robotics focus.",
+        "Pin your Tech Unleash 4.0 post and e-Yantra certificate in a new Featured section.",
+        "Expand your 1-paragraph About into 3 structured paragraphs with a CTA."
+      ],
+      "normal_college_student": [
+        "Add your e-Yantra Robotics Sprint I project, Hackvento project, and web dev builds to a new Projects section.",
+        "Add 2–3 bullet points under your GDG Technical and NSS Technical roles.",
+        "Expand Skills from 3 to 10+ (add C++, DSA, JavaScript, Embedded Systems/IoT, Git)."
+      ],
+      "new_to_professional_life": [
+        "Include a GitHub profile link in Featured and clickable repo links on your Projects.",
+        "Add your Techfest IIT Bombay College Ambassador role to Experience or Volunteering.",
+        "Post original technical or hackathon updates at least 2x/month."
+      ],
+      "veteran_tech_expert": [
+        "A 2nd-year aiming for software engineering cannot have an empty Projects section—document 2–3 C++/Web/Robotics repos with code links.",
+        "Add C++ and DSA to your Skills section so it matches your headline.",
+        "Use a cleaner portrait without a thumbs-up if targeting formal tech internships."
+      ],
+      "priority_top_5": [
+        "Add a Projects section (e-Yantra Robotics, Hackvento, Web Dev projects) with GitHub links.",
+        "Create a Featured section pinning your GitHub, e-Yantra cert, and Tech Unleash post.",
+        "Expand Skills from 3 to 10+ items (adding C++, DSA, JS, Embedded/IoT, Git).",
+        "Add 2–3 bullet points under GDG Technical and NSS Technical roles.",
+        "Replace the wooden-planks banner with a clean tech/engineering banner and post 2x/month."
+      ]
+    }
+  },
+  {
+    "rank": 8,
+    "name": "Abhinav Chaurasiya",
+    "branch": "EI",
+    "roll_number": "25E3005/DE25242",
+    "vertical": "Production",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/imabhi91",
+    "treat_statement": "I believe my profile deserves this treat because as an Electronics & Instrumentation Engineering student at IET DAVV,  I'm exploring the world of software development alongside my core engineering studies. From learning Java, DSA and web development to exploring real world problem statements through hackathons.\nI don't claim to know it all, but I'm always ready to learn, contribute and build. And maybe that's exactly why my profile deserves this treat.",
+    "status": "evaluated",
+    "final_score": 4.9,
+    "persona_scores": {
+      "tech_newbie": 5.8,
+      "normal_college_student": 5.3,
+      "new_to_professional_life": 4.8,
+      "veteran_tech_expert": 3.8
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 8,
+        "average": 8.8,
+        "visibility": "visible",
+        "evidence": "Real formal portrait wearing glasses, grey suit, and tie with arms crossed against a wooden-slat wall; sharp focus, confident posture, clear face."
+      },
+      "banner_image": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Custom dark desk flat-lay banner (silver laptop, notebook, pen) with cursive 'Abhinav Chaurasiya' and email; clean and sharp."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 4,
+        "average": 4.5,
+        "visibility": "visible",
+        "evidence": "Default generic headline ('Student at Institute of Engineering & Technology DAVV, Indore'). Good 3-paragraph About (E&I, Java/DSA, web dev, GDG Production). Posts are 10mo–1yr old (HACKVENTO 98 reactions, SIH2025, GDG Production)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.5,
+        "visibility": "visible",
+        "evidence": "3 educations including IET DAVV Indore Electronics & Instrumentation (2025–2029) and Govt. Excellence School No.1 Bhind (86.2%); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 4,
+        "normal_college_student": 4,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 3,
+        "average": 3.8,
+        "visibility": "visible",
+        "evidence": "Experience: GDG Production Team Member (1 yr 2 mos, no description). Projects section is absent (despite HACKVENTO 2K26 & SIH2025 in old posts)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 4,
+        "normal_college_student": 4,
+        "new_to_professional_life": 3,
+        "veteran_tech_expert": 3,
+        "average": 3.5,
+        "visibility": "visible",
+        "evidence": "630 followers (connections count not visible); inactive for 10 months (last post was 10mo ago, though it got 98 reactions)."
+      },
+      "skills_section": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 5.8,
+        "visibility": "visible",
+        "evidence": "10 skills listed (top: SQL, MongoDB); Licenses & certifications section is absent."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Abhinav's suit portrait and dark desk banner look super executive and polished! Updating his generic 'Student at IET DAVV' headline and posting again after 10 months will bring his profile back to life.",
+      "normal_college_student": "Great headshot, 630 followers, HACKVENTO 98 reactions, and 10 skills (SQL, MongoDB). Biggest issues: generic headline, 10-month posting gap, no Projects, and no Featured section.",
+      "new_to_professional_life": "Top-tier visual presentation and solid backend skills (SQL, MongoDB), yet a default 'Student at...' headline, zero projects, and 10 months of silence make it look dormant.",
+      "veteran_tech_expert": "Sharp portrait, but a 2nd-year with a generic 'Student at...' headline, zero Projects, no GitHub link, and no activity in 10 months won't show up in any technical search."
+    },
+    "strengths": [
+      "Executive-grade suit portrait and clean custom dark desk banner with email",
+      "Clear 3-paragraph About section and 10 technical skills (SQL, MongoDB)",
+      "630 followers and 1+ year GDG Production tenure"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the default 'Student at Institute of Engineering & Technology DAVV, Indore' headline with your stack and role (e.g., 'E&I @ IET DAVV | Java, Web Dev & SQL | Production @ GDGoC').",
+        "Publish a fresh post—you haven't posted in 10 months!",
+        "Pin your 98-reaction HACKVENTO 2K26 post in a new Featured section."
+      ],
+      "normal_college_student": [
+        "Add your HACKVENTO 2K26 and SIH2025 projects (plus any web dev projects) to a new Projects section.",
+        "Add 2–3 bullet points under your GDG Production Team Member role.",
+        "Add Java and DSA to your Skills section (currently SQL/MongoDB are top, matching your About's Java/DSA)."
+      ],
+      "new_to_professional_life": [
+        "Attach GitHub repository links to your Projects and Featured section.",
+        "Add any hackathon or course certificates to Licenses & Certifications.",
+        "Post 2x/month sharing Java/web dev builds or GDG production behind-the-scenes."
+      ],
+      "veteran_tech_expert": [
+        "Never leave a default 'Student at...' headline—it's the #1 missed SEO/recruiter hook on LinkedIn.",
+        "Back up SQL, MongoDB, Java, and Web Dev with 2–3 real repositories on GitHub.",
+        "Add 'B.Tech' as your degree under IET DAVV in Education."
+      ],
+      "priority_top_5": [
+        "Replace the default 'Student at...' headline with your E&I branch, Java/Web/SQL stack, and GDG role.",
+        "Add a Projects section (HACKVENTO, SIH2025, full-stack web apps) with GitHub links.",
+        "Create a Featured section pinning your HACKVENTO post and GitHub profile.",
+        "Resume posting at least 2x/month (inactive for 10 months) and add bullet points to GDG Production.",
+        "Add Java/DSA to Skills and any hackathon certificates to Licenses & Certifications."
+      ]
+    }
+  },
+  {
+    "rank": 9,
+    "name": "Heer Adwani",
+    "branch": "CSE",
+    "roll_number": "DE25142",
+    "vertical": "Design",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/heer-adwani-3b90b631a",
+    "treat_statement": "Curiosity, consistency and a little ambition deserve some celebration .\nToo because behind this profile is someone delving curiosity into skills, new ideas into projects, and small steps turning to bigger achievements. Which is what i think is treat-worthy.",
+    "status": "evaluated",
+    "final_score": 4.8,
+    "persona_scores": {
+      "tech_newbie": 5.7,
+      "normal_college_student": 5.6,
+      "new_to_professional_life": 4.7,
+      "veteran_tech_expert": 3.4
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Real outdoor portrait in a black collared shirt against greenery; natural daylight, smiling, clear face."
+      },
+      "banner_image": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 5.8,
+        "visibility": "visible",
+        "evidence": "Custom black minimalist banner with 'LEARN BUILD INNOVATE GROW' on the left (partially clipped behind avatar) and 'Turn Imagination into Innovation' on the right."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 6,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.0,
+        "visibility": "visible",
+        "evidence": "Long headline with minor spacing ('Python /Java', 'member)| UI/UX'). 1-paragraph About. 1 original post 3w ago (Tech Unleashed 4.0 organizing, 60 reactions, 5 comments) + 1 repost 1mo ago."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech CS (2025–2029, official logo) and lowercase 'St arnolds higher secondary school indore' (no dates/grades)."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 3,
+        "average": 4.2,
+        "visibility": "visible",
+        "evidence": "Experience: GDG Design member (11 mos, no description). Projects section is absent (despite mentioning 'Hackathons & SIH' and 'C++/Python/Java/UI-UX' in headline)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.2,
+        "visibility": "visible",
+        "evidence": "500+ connections, 749 followers; active 3w ago (60 reactions, 5 comments)."
+      },
+      "skills_section": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 3,
+        "average": 4.2,
+        "visibility": "visible",
+        "evidence": "4 skills listed (top: Vibe Coding, Figma); Licenses & certifications section is absent."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Heer has a warm, clear outdoor portrait and 749 followers! Fixing the clipped text behind her photo on the banner and adding a Featured post will make it look much sharper.",
+      "normal_college_student": "749 followers, 11 months in GDG Design, and 60 reactions on Tech Unleashed—good 2nd-year base. Missing Projects, Featured, role descriptions, and listing 'Vibe Coding' as #1 skill hurts it.",
+      "new_to_professional_life": "Good portrait and network, yet for a 2nd-year CSE student claiming C++/Python/Java/DSA/UI-UX, having zero Projects, only 4 skills (led by 'Vibe Coding'), and no role descriptions is a big gap.",
+      "veteran_tech_expert": "Headline claims C++, Python, Java, DSA, SIH, UI/UX—yet Skills has 'Vibe Coding' at #1, Projects is completely empty, Experience has no bullets, and the banner text is clipped behind the avatar."
+    },
+    "strengths": [
+      "Clear, natural-light portrait and 500+ connections (749 followers)",
+      "11-month tenure as GDG Design Member and 60 reactions on Tech Unleashed 4.0 post",
+      "Figma listed in Skills"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Remove or shift the 'LEARN BUILD INNOVATE GROW' text on the left of your banner so your profile picture doesn't clip it.",
+        "Fix spacing in your headline ('Python / Java | GDG Design Member | UI/UX') and shorten it slightly.",
+        "Expand your 1-paragraph About into 3 clear paragraphs with a CTA."
+      ],
+      "normal_college_student": [
+        "Add 2–3 UI/UX (Figma) or C++/Python/SIH projects to a new Projects section.",
+        "Pin your Tech Unleashed 4.0 post and a Figma/GitHub link in a new Featured section.",
+        "Add 2–3 bullet points under your GDG Design Member role."
+      ],
+      "new_to_professional_life": [
+        "Replace 'Vibe Coding' as your #1 skill with C++, Python, Java, DSA, and UI/UX Design (and expand Skills from 4 to 10+).",
+        "Fix 'St arnolds higher secondary school indore' capitalization and add dates/grades.",
+        "Post original project or design updates 2x/month."
+      ],
+      "veteran_tech_expert": [
+        "Remove 'Vibe Coding' from Skills—for a 2nd-year CSE student, it undermines the credibility of your C++/Java/DSA claims.",
+        "Attach clickable GitHub and Figma links in Projects and Featured.",
+        "Substantiate 'Hackathons & SIH' in Projects or Honors & Awards."
+      ],
+      "priority_top_5": [
+        "Remove 'Vibe Coding' from top Skills and list C++, Python, Java, DSA, and UI/UX (expanding to 10+ skills).",
+        "Add a Projects section with 2–3 coding/SIH or Figma UI/UX projects and link them in Featured.",
+        "Add 2–3 bullet points under your GDG Design Member role and expand your About section.",
+        "Fix the clipped left-side banner text and clean up headline spacing.",
+        "Fix lowercase school name in Education and post original work 2x/month."
+      ]
+    }
+  },
+  {
+    "rank": 10,
+    "name": "Arshita Singhwane",
+    "branch": "CSE",
+    "roll_number": "DE25107",
+    "vertical": "Production",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/arshita-singhwane-496880381",
+    "treat_statement": "Because apparently “just being a student” wasn't enough. I joined GDG, took up leadership, worked behind the scenes to make tech events happen, participated in hackathons, helped other teams, and even made it to the SIH internal shortlist all while figuring out college.",
+    "status": "evaluated",
+    "final_score": 4.5,
+    "persona_scores": {
+      "tech_newbie": 4.3,
+      "normal_college_student": 5.2,
+      "new_to_professional_life": 4.7,
+      "veteran_tech_expert": 3.6
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 5.8,
+        "visibility": "visible",
+        "evidence": "Real outdoor standing photo in a black collared t-shirt with college ID lanyard and jeans against green hedges; natural daylight, face slightly small in frame."
+      },
+      "banner_image": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn grey-blue geometric banner (not customized)."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 4,
+        "normal_college_student": 5,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 4,
+        "average": 4.2,
+        "visibility": "visible",
+        "evidence": "Very long headline with double spaces. About section is absent. Activity shows only 2 reposts (3w and 1mo ago), with zero original posts visible."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.2,
+        "visibility": "visible",
+        "evidence": "3 educations including IET DAVV Indore BTech CS (Aug 2025–Jul 2029, Grade: 9.41 CGPA) and St. Norbert School 12th (88.2%); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 6,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 4,
+        "average": 5.8,
+        "visibility": "visible",
+        "evidence": "Experience: GDG Production Team Lead (1 yr 1 mo, Member -> Lead) and GSSoC 'Open Source Contributer' (typo, 8 mos, no descriptions). Projects section is absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 3,
+        "average": 4.2,
+        "visibility": "visible",
+        "evidence": "500+ connections, 748 followers; reposted 3w and 1mo ago, but zero original posts visible."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 5,
+        "average": 6.2,
+        "visibility": "visible",
+        "evidence": "16 skills listed (top: Java, Prompt Engineering); 2 Google Cloud certifications (Nov 2026)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Arshita has an awesome 9.41 CGPA, 748 followers, and is Production Team Lead at GDG! However, the default grey banner, no About section, and no original posts make it feel unfinished.",
+      "normal_college_student": "9.41 CGPA, GSSoC contributor, GDG Production Lead, and 16 skills—super strong 2nd-year resume! It's just missing About, Projects, Featured, a custom banner, and original posts.",
+      "new_to_professional_life": "High GPA and real leadership/open-source credentials, yet the profile presentation lags behind: default banner, no About, 'Contributer' typo, no Projects, and only reposts.",
+      "veteran_tech_expert": "9.41 CGPA and GSSoC are great signals, but zero Projects, no GitHub link, no About, 'Open Source Contributer' typo, 'Prompt Engineering' as a top skill, and zero original posts leave her engineering work invisible."
+    },
+    "strengths": [
+      "Strong academics (9.41 CGPA at IET DAVV, 88.2% in 12th) with official logos",
+      "GDG Production Team Lead progression (1 yr 1 mo) + GSSoC contributor",
+      "500+ connections (748 followers), 16 skills, and 2 Google Cloud certifications"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the default LinkedIn grey-blue banner with a custom 1584x396 banner.",
+        "Crop your profile photo closer to your head and shoulders (without the ID lanyard).",
+        "Write a clear 3-paragraph About section introducing your CSE journey, GDG Production Lead role, and GSSoC work."
+      ],
+      "normal_college_student": [
+        "Fix the 'Open Source Contributer' typo to 'Open Source Contributor' and add 2–3 bullet points under GSSoC and GDG.",
+        "Add 2–3 coding/SIH/GSSoC projects to a new Projects section.",
+        "Publish original posts (e.g., your SIH shortlist or GDG Production Lead reflections) instead of only reposting."
+      ],
+      "new_to_professional_life": [
+        "Create a Featured section linking your GitHub profile, GSSoC PRs, and top posts.",
+        "Pin Python, C++, or DSA alongside Java instead of 'Prompt Engineering' in your top skills.",
+        "Trim your headline (use single '|' instead of '||' and remove extra spaces)."
+      ],
+      "veteran_tech_expert": [
+        "Back up 'AI/ML, Python, C++, Java, CP' and GSSoC with clickable GitHub repos and PR links—otherwise recruiters can't verify any code.",
+        "Fix 'Contributer' typo immediately.",
+        "Write 1–2 original technical posts per month."
+      ],
+      "priority_top_5": [
+        "Write a 3-paragraph About section and replace the default banner with a custom 1584x396 banner.",
+        "Add a Projects section (GSSoC, SIH, AI/ML/Java projects) with GitHub links and add them to Featured.",
+        "Fix the 'Open Source Contributer' typo and add bullet points under GDG Production Lead and GSSoC.",
+        "Start posting original updates (stop relying only on reposts) and crop your profile photo closer.",
+        "Trim headline spacing ('||') and pin core engineering skills ahead of 'Prompt Engineering'."
+      ]
+    }
+  },
+  {
+    "rank": 11,
+    "name": "Rudra Borana",
+    "branch": "CSE",
+    "roll_number": "25C3057",
+    "vertical": "Production",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/rudra-borana-88b7b9241",
+    "treat_statement": "My profile deserves a treat so that I'll get motivated to make it even better.",
+    "status": "evaluated",
+    "final_score": 3.6,
+    "persona_scores": {
+      "tech_newbie": 3.8,
+      "normal_college_student": 4.0,
+      "new_to_professional_life": 3.7,
+      "veteran_tech_expert": 3.1
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn grey-blue ghost/avatar placeholder (no real photo)."
+      },
+      "banner_image": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Custom misty river/boat landscape photo with birds and a person standing on the boat roof; clean, moody, no text clutter."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 4,
+        "normal_college_student": 4,
+        "new_to_professional_life": 4,
+        "veteran_tech_expert": 3,
+        "average": 3.8,
+        "visibility": "visible",
+        "evidence": "Specific headline (Video Editor & Motion Graphics Designer | Student at IET DAVV). About section is absent. Only 1 post (5mo ago Green Hackathon, 6 reactions)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech CS (Aug 2025–Nov 2029) and Mount Litera Zee School (Apr 2013–Mar 2022); official logos present."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 4.8,
+        "visibility": "visible",
+        "evidence": "Experience: Freelance Video Editor (1 yr 2 mos, 3 bullet points covering Premiere Pro, After Effects, motion graphics, sound design). Projects section is absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 2,
+        "normal_college_student": 2,
+        "new_to_professional_life": 2,
+        "veteran_tech_expert": 2,
+        "average": 2.0,
+        "visibility": "visible",
+        "evidence": "46 connections, 47 followers; very low activity (1 post 5 months ago, 6 reactions)."
+      },
+      "skills_section": {
+        "tech_newbie": 5,
+        "normal_college_student": 5,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 4.8,
+        "visibility": "visible",
+        "evidence": "5 skills listed (Motion Graphics, Motion Design); Test scores (2 entries); Licenses & certifications absent."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Rudra has a cool misty-river banner and real freelance video editing experience, but with no profile photo, no About section, and only 46 connections, it feels very quiet.",
+      "normal_college_student": "1+ year of freelance Premiere Pro/After Effects work is great for a 2nd-year, yet having 46 connections, no photo, no Featured showreel, and no posts in 5 months holds it way back.",
+      "new_to_professional_life": "A Video Editor & Motion Graphics Designer without a Featured showreel/portfolio link or a profile photo is missing the two most important things clients/recruiters look for.",
+      "veteran_tech_expert": "Default ghost avatar, 46 connections, no About, no Featured showreel, and zero CS projects despite being a 2nd-year B.Tech CSE student. Needs a photo, portfolio links, and active networking."
+    },
+    "strengths": [
+      "1+ year of Freelance Video Editor experience with 3 clear bullet points (Premiere Pro, After Effects, Sound Design)",
+      "Complete Education section with official logos"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Upload a clear, well-lit headshot to replace the default LinkedIn ghost avatar.",
+        "Write a 3-paragraph About section introducing your CSE degree, freelance video/motion graphics work, and collaboration CTA.",
+        "Connect with classmates, seniors, and creators to grow from 46 toward 300+ connections."
+      ],
+      "normal_college_student": [
+        "Create a Featured section with your video editing showreel (YouTube/Drive/Behance) and best motion graphics work.",
+        "Add 2–3 video editing or CSE projects (including your 36-hour Green Hackathon project) to a new Projects section.",
+        "Post original edits, motion-graphics breakdowns, or CSE updates at least 2x/month (last post was 5 months ago)."
+      ],
+      "new_to_professional_life": [
+        "Add Premiere Pro, After Effects, Sound Design, and CSE skills (C++/Python) to your Skills section (currently 5 skills).",
+        "Quantify your Freelance Video Editor bullets (e.g., number of client projects, views/retention).",
+        "Shorten 'Student At Institute Of Engineering And Technology DAVV Indore' in headline to 'CSE @ IET DAVV'."
+      ],
+      "veteran_tech_expert": [
+        "Visual creators cannot skip a profile photo or a Featured portfolio—put your showreel front and center.",
+        "Show at least 1–2 CSE coding projects alongside your video editing work so your B.Tech degree is represented.",
+        "Build a real network; 46 connections in 2nd year limits reach."
+      ],
+      "priority_top_5": [
+        "Upload a clear headshot to replace the default ghost avatar.",
+        "Create a Featured section with your video editing / motion graphics showreel and add Projects (including Green Hackathon).",
+        "Write a 3-paragraph About section and shorten your headline ('Video Editor & Motion Designer | CSE @ IET DAVV').",
+        "Grow connections from 46 to 300+ and post original edits/updates 2x/month.",
+        "Expand Skills to include Premiere Pro, After Effects, and core CSE skills, and quantify freelance bullets."
+      ]
+    }
+  },
+  {
+    "rank": 12,
+    "name": "Yatharth Anand",
+    "branch": "MECH",
+    "roll_number": "25m3077, de25710",
+    "vertical": "PR",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/yatharth-anand-143622225",
+    "treat_statement": "pretty basic it is",
+    "status": "evaluated",
+    "final_score": 0.8,
+    "persona_scores": {
+      "tech_newbie": 0.9,
+      "normal_college_student": 1.0,
+      "new_to_professional_life": 0.8,
+      "veteran_tech_expert": 0.5
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn grey-blue ghost/avatar placeholder (no profile photo)."
+      },
+      "banner_image": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn grey-blue geometric banner (not customized)."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Headline is literally '--'. About section is absent. Zero posts or reshares (only 3 generic 'Congratulations!' comments)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is absent."
+      },
+      "education_section": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 5,
+        "average": 5.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech Mechanical Engineering (Aug 2025–Jun 2029) with official logo. No school education, grades, or activities."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Both Experience and Projects sections are completely absent."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 1,
+        "normal_college_student": 1,
+        "new_to_professional_life": 1,
+        "veteran_tech_expert": 1,
+        "average": 1.0,
+        "visibility": "visible",
+        "evidence": "84 followers; zero posts, only 3 generic 'Congratulations!' comments (last 1mo ago)."
+      },
+      "skills_section": {
+        "tech_newbie": 2,
+        "normal_college_student": 2,
+        "new_to_professional_life": 2,
+        "veteran_tech_expert": 1,
+        "average": 1.8,
+        "visibility": "visible",
+        "evidence": "2 generic skills listed (Engineering, Research Skills); Licenses & certifications absent."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Yatharth's profile is basically an empty shell right now—no photo, no banner, a '--' headline, and no About section. It's impossible to get a sense of who he is.",
+      "normal_college_student": "For a 2nd-year student, having a blank '--' headline, default avatar/banner, zero projects, zero clubs/experience, and only 84 followers is way behind peers.",
+      "new_to_professional_life": "Completely unbuilt profile. Without a headshot, headline, About, Experience, or Projects, no recruiter or peer would engage with this.",
+      "veteran_tech_expert": "Essentially a placeholder account: '--' headline, default ghost avatar, default banner, zero projects, zero experience, 2 generic skills. Needs a full build from scratch."
+    },
+    "strengths": [
+      "Official IET DAVV Mechanical Engineering entry with college logo"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Upload a clear, well-lit headshot to replace the default ghost avatar.",
+        "Add a custom 1584x396 banner matching Mechanical Engineering / PR.",
+        "Replace '--' in your headline with your degree, branch, and interests (e.g., 'B.Tech Mechanical @ IET DAVV | CAD & PR Enthusiast')."
+      ],
+      "normal_college_student": [
+        "Write a 3-paragraph About section introducing your 2nd-year Mechanical journey and goals.",
+        "Add any college clubs, events, or internships to Experience, and add 1–2 CAD/Mechanical projects.",
+        "Connect with classmates, seniors, and alumni to grow beyond 84 followers."
+      ],
+      "new_to_professional_life": [
+        "Expand Skills from 2 generic terms ('Engineering, Research Skills') to specific tools (AutoCAD, SolidWorks, Python, Communication, PR).",
+        "Publish your first original post (e.g., a Mechanical project, workshop takeaway, or event recap).",
+        "Add your 12th/10th school education and any certifications."
+      ],
+      "veteran_tech_expert": [
+        "A '--' headline and zero projects in 2nd year signals complete inactivity—build and document at least 1–2 concrete engineering projects.",
+        "Create a Featured section once you have a project report, CAD portfolio, or post to showcase.",
+        "Stop leaving only 'Congratulations!' comments; share thoughtful observations or original work."
+      ],
+      "priority_top_5": [
+        "Replace the '--' headline with a specific headline and write a 3-paragraph About section.",
+        "Upload a clear headshot and a custom 1584x396 banner.",
+        "Add Experience (clubs, internships, volunteering) and 1–2 Mechanical/CAD projects.",
+        "Expand Skills to 8–12 specific technical and PR skills (beyond 'Engineering, Research Skills').",
+        "Grow your network past 200+ connections and publish original posts."
+      ]
+    }
+  }
+]
