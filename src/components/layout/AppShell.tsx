@@ -77,7 +77,7 @@ export function AppShell({
         <Sheet open={drawerOpen} onOpenChange={setDrawerOpen}>
           <SheetContent
             side="left"
-            className="relative flex h-[100dvh] w-[min(88vw,340px)] flex-col border-r-2 border-[var(--graphite)] bg-[var(--paper-card)] p-0 text-[var(--graphite)]"
+            className="flex h-[100dvh] w-[min(88vw,340px)] flex-col border-r-2 border-[var(--graphite)] bg-[var(--paper-card)] p-0 text-[var(--graphite)]"
           >
             <SpiralBinding count={15} />
             <SheetHeader className="shrink-0 border-b-[1.5px] border-dashed border-[var(--graphite)]/25 px-4 py-3 pl-6 text-left">
