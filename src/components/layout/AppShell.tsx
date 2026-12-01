@@ -62,9 +62,9 @@ export function AppShell({
         <Sheet open={drawerOpen} onOpenChange={setDrawerOpen}>
           <SheetContent
             side="left"
-            className="w-[min(88vw,340px)] border-r border-white/10 bg-[#080a12]/95 p-0 backdrop-blur-xl"
+            className="flex h-[100dvh] w-[min(88vw,340px)] flex-col border-r border-white/10 bg-[#080a12]/95 p-0 backdrop-blur-xl"
           >
-            <SheetHeader className="border-b border-white/10 px-4 py-3 text-left">
+            <SheetHeader className="shrink-0 border-b border-white/10 px-4 py-3 text-left">
               <SheetTitle className="text-sm font-semibold text-zinc-100">
                 Profile Palette
               </SheetTitle>
@@ -72,7 +72,7 @@ export function AppShell({
                 Filter and select participants by year
               </SheetDescription>
             </SheetHeader>
-            <div className="h-[calc(100dvh-56px)]">
+            <div className="min-h-0 flex-1 overflow-hidden">
               <SidebarPanelContent onNavigate={() => setDrawerOpen(false)} />
             </div>
           </SheetContent>

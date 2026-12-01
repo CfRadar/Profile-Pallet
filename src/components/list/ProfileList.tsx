@@ -30,7 +30,7 @@ export function ProfileList({
   }
 
   return (
-    <ScrollArea className="flex-1 pr-1">
+    <ScrollArea className="min-h-0 flex-1 pr-1">
       <AnimatePresence mode="wait">
         <m.div
           key={year}
