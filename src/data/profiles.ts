@@ -1,7 +1,7 @@
 import firstYearRaw from "@/data/1st_year_ranking.json";
 import secondYearRaw from "@/data/2nd_year_ranking.json";
 import thirdYearRaw from "@/data/3rd_year_ranking.json";
-import { QUOTES, type Quote } from "@/data/quotes";
+import { ANURAG_QUOTE, QUOTES, type Quote } from "@/data/quotes";
 import type { Profile, ProfileRecord, YearKey } from "@/types/profile";
 
 function slugifyRollNumber(rollNumber: string, fallback: string): string {
@@ -94,6 +94,9 @@ export function filterProfiles(list: ProfileRecord[], query: string): ProfileRec
 }
 
 export function getProfileQuote(profile: ProfileRecord): Quote {
+  if (profile.id === "24t5111") {
+    return ANURAG_QUOTE;
+  }
   return QUOTES[profile.quoteIndex];
 }
 
