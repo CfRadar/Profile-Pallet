@@ -793,6 +793,138 @@
   },
   {
     "rank": 7,
+    "name": "Chahak Moolchandani",
+    "branch": "ENTC",
+    "roll_number": "26T1115",
+    "vertical": "Technical",
+    "year": "1st",
+    "linkedin_url": "https://www.linkedin.com/in/chahak-moolchandani-869046208",
+    "treat_statement": "Why My Profile Stands Out:\nTechnical & Problem-Solving:\nHackathon Winner: Secured 3rd place at Code Conquerors, 2nd place in the Hack Club Game Development Competition, and cleared the internal round of Smart India Hackathon (SIH).\nProject Builder: Developed real-world web applications including Railpulse and IET Exam Study Hub to solve practical user challenges.\n\nCore Stack & DSA: Proficient in C++, Object-Oriented Programming (OOP), JavaScript, HTML, CSS, and Linux. Actively practice Data Structures and Algorithms (DSA) on LeetCode and Codeforces.\n\nLeadership & Communication:\nStudent Leadership: Served as Head Girl, leading student initiatives and representing the student body.\nPublic Speaking: Multiple-time debate competition winner with strong presentation and communication skills.",
+    "status": "evaluated",
+    "final_score": 6.5,
+    "persona_scores": {
+      "tech_newbie": 7.0,
+      "normal_college_student": 7.3,
+      "new_to_professional_life": 6.6,
+      "veteran_tech_expert": 5.2
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 9,
+        "veteran_tech_expert": 8,
+        "average": 8.8,
+        "visibility": "visible",
+        "evidence": "Custom formal headshot (506x506) wearing a black blazer and white collared shirt against a clean light background; sharp focus, even lighting, clear face."
+      },
+      "banner_image": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.5,
+        "visibility": "visible",
+        "evidence": "Custom cover/banner image (1400x350) present, replacing the previous default LinkedIn banner."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 8.0,
+        "visibility": "visible",
+        "evidence": "Detailed keyword-rich headline ('Technical Member @GDG On Campus and Robotronics | ENTC @IET-DAVV | 2x Hackathon Podium Finisher | C++ • JavaScript • Linux • DSA'). Structured multi-paragraph About covering 1st-year ENTC, hackathon wins (Code Conquerors 3rd, Hack Club 2nd, SIH internal), 3 named projects, C++/JS/Linux/DSA, Head Girl, and CTA. 3 recent original posts (2w–3w ago, 50–66 reactions, up to 29 comments)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is not present on the profile."
+      },
+      "education_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 7,
+        "new_to_professional_life": 6,
+        "veteran_tech_expert": 6,
+        "average": 6.5,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore B.Tech Electronics and Telecommunication (2026–2030) and Carmel Convent School - India (with Leadership and Public Speaking skills); official logos present, though school dates/grades are omitted."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 7,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 5,
+        "average": 6.8,
+        "visibility": "visible",
+        "evidence": "Experience (2 entries): Member Technical at GDG On Campus IET-DAVV (2 mos, DSA & C++) and Technical Member at Robotronics IET DAVV (2 mos, Embedded Systems), though without bullet descriptions. Dedicated Projects section is absent (projects Railpulse, IET Exam Study Hub, Resource Manager are described in About & posts)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 7,
+        "average": 7.5,
+        "visibility": "visible",
+        "evidence": "306 connections, 306 followers; actively posting (3 original posts in last 2–3 weeks with 50–66 reactions and 5–29 comments)."
+      },
+      "skills_section": {
+        "tech_newbie": 7,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 7.0,
+        "visibility": "visible",
+        "evidence": "9 skills listed (top: DSA, Linux); 1 License & certification (Code Conqueror Hackathon 3rd position by WeCodeCoders, Nov 2026, with Certificate PDF attached). No dedicated Honors & awards section."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Chahak's upgraded profile looks super polished! The formal blazer headshot, custom banner, clear structured About section, and active posts make her achievements easy to read and very impressive.",
+      "normal_college_student": "Massive upgrade for a 1st-year—2x hackathon podium finishes, SIH internal round, GDG Technical + Robotronics, 9 skills (DSA, Linux), and a verified certificate. Adding a Projects section and Featured posts would make it near-perfect.",
+      "new_to_professional_life": "Strong technical positioning and genuine hackathon proof of work. The only remaining gaps are moving Railpulse, IET Exam Study Hub, and Resource Manager into a dedicated Projects section with GitHub/live links, adding a Featured section, and adding role bullets.",
+      "veteran_tech_expert": "Night-and-day improvement: real technical stack (C++, JS, Linux, DSA), 2x hackathon podiums, and active engineering clubs. To pass strict technical vetting, move the 3 projects out of About prose into the Projects section with clickable GitHub repos and pin them in Featured."
+    },
+    "strengths": [
+      "Sharp blazer headshot, custom 1400x350 banner, and well-structured multi-paragraph About with CTA",
+      "2x Hackathon podium finishes (3rd at Code Conquerors with attached certificate, 2nd at Hack Club Game Dev) + SIH internal round",
+      "Dual technical club roles (GDG On Campus Member Technical + Robotronics Technical Member) and 9 aligned skills (DSA, Linux)"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Create a Featured section pinning your Code Conqueror 3rd-place post and GDG Technical reflection post.",
+        "Add your Class 12th/10th dates and board grades under Carmel Convent School.",
+        "Keep posting original hackathon and project updates 2x/month."
+      ],
+      "normal_college_student": [
+        "Move Railpulse, IET Exam Study Hub, and Resource Manager into a dedicated Projects section with tech stacks.",
+        "Add 2–3 bullet points under both your GDG Member Technical and Robotronics Technical Member roles.",
+        "Add your hackathon wins (Code Conquerors 3rd, Hack Club 2nd, SIH) to a dedicated Honors & Awards section."
+      ],
+      "new_to_professional_life": [
+        "Attach clickable GitHub repository and live demo links to your 3 projects and feature them in Featured.",
+        "Include links to your LeetCode and Codeforces profiles in Featured or Contact Info.",
+        "Grow connections from 306 toward 500+ by connecting with hackathon peers and seniors."
+      ],
+      "veteran_tech_expert": [
+        "Listing project names in About without a Projects section or GitHub links leaves code unverified—publish repos for Railpulse and Resource Manager.",
+        "Describe your concrete engineering contributions in Robotronics (Embedded Systems) and GDG under Experience.",
+        "Keep your skills list focused on verifiable languages/tools as you add Embedded/JS projects."
+      ],
+      "priority_top_5": [
+        "Create a dedicated Projects section for Railpulse, IET Exam Study Hub, and Resource Manager with GitHub/live links.",
+        "Add a Featured section pinning your Code Conqueror 3rd-place post, top GitHub repos, and LeetCode/Codeforces.",
+        "Add 2–3 bullet-point descriptions under GDG Member Technical and Robotronics Technical Member.",
+        "Add your hackathon podium wins to a dedicated Honors & Awards section.",
+        "Add school dates/grades under Carmel Convent School and grow connections toward 500+."
+      ]
+    }
+  },
+  {
+    "rank": 8,
     "name": "Khushi Gupta",
     "branch": "EEE",
     "roll_number": "26L1033",
@@ -924,7 +1056,7 @@
     }
   },
   {
-    "rank": 8,
+    "rank": 9,
     "name": "Parth Saxena",
     "branch": "CSBS",
     "roll_number": "26B1140",
@@ -1056,7 +1188,7 @@
     }
   },
   {
-    "rank": 9,
+    "rank": 10,
     "name": "Shivansh Pandey",
     "branch": "IP",
     "roll_number": "26P1055",
@@ -1188,7 +1320,7 @@
     }
   },
   {
-    "rank": 10,
+    "rank": 11,
     "name": "Aditi Rajle",
     "branch": "ENTC",
     "roll_number": "26T1002",
@@ -1320,7 +1452,7 @@
     }
   },
   {
-    "rank": 11,
+    "rank": 12,
     "name": "Taha Kaleemi",
     "branch": "CSBS",
     "roll_number": "26B1064",
@@ -1452,7 +1584,7 @@
     }
   },
   {
-    "rank": 12,
+    "rank": 13,
     "name": "Vanshika Chouhan",
     "branch": "CSE",
     "roll_number": "DE260230",
@@ -1584,7 +1716,7 @@
     }
   },
   {
-    "rank": 13,
+    "rank": 14,
     "name": "Chinmay Mahajan",
     "branch": "CSE",
     "roll_number": "DE260115",
@@ -1716,7 +1848,7 @@
     }
   },
   {
-    "rank": 14,
+    "rank": 15,
     "name": "Yashraj Chaudhari",
     "branch": "ENTC",
     "roll_number": "26T1079",
@@ -1848,7 +1980,7 @@
     }
   },
   {
-    "rank": 15,
+    "rank": 16,
     "name": "Sanskruti Suryavanshi",
     "branch": "CSE",
     "roll_number": "DE260198",
@@ -1980,7 +2112,7 @@
     }
   },
   {
-    "rank": 16,
+    "rank": 17,
     "name": "Avani Gupta",
     "branch": "EEE",
     "roll_number": "26L1013",
@@ -2112,7 +2244,7 @@
     }
   },
   {
-    "rank": 17,
+    "rank": 18,
     "name": "Sanskar Mittal",
     "branch": "CSBS",
     "roll_number": "26B1152",
@@ -2244,7 +2376,7 @@
     }
   },
   {
-    "rank": 18,
+    "rank": 19,
     "name": "Divyanshi Gupta",
     "branch": "CSBS",
     "roll_number": "26B1021",
@@ -2376,7 +2508,7 @@
     }
   },
   {
-    "rank": 19,
+    "rank": 20,
     "name": "Himanshi Bhargava",
     "branch": "ENTC",
     "roll_number": "26T1127",
@@ -2508,7 +2640,7 @@
     }
   },
   {
-    "rank": 20,
+    "rank": 21,
     "name": "Aryan narwariya",
     "branch": "EEE",
     "roll_number": "26l1012",
@@ -2640,7 +2772,7 @@
     }
   },
   {
-    "rank": 21,
+    "rank": 22,
     "name": "Riya Laad",
     "branch": "MECH",
     "roll_number": "26M1060",
@@ -2772,7 +2904,7 @@
     }
   },
   {
-    "rank": 22,
+    "rank": 23,
     "name": "Anubhuti Minj",
     "branch": "CSBS",
     "roll_number": "26B1113",
@@ -2904,7 +3036,7 @@
     }
   },
   {
-    "rank": 23,
+    "rank": 24,
     "name": "Ritika Jain",
     "branch": "CSE",
     "roll_number": "26C1152",
@@ -3036,7 +3168,7 @@
     }
   },
   {
-    "rank": 24,
+    "rank": 25,
     "name": "Somya Dhakad",
     "branch": "IT",
     "roll_number": "26I1174",
@@ -3168,7 +3300,7 @@
     }
   },
   {
-    "rank": 25,
+    "rank": 26,
     "name": "Deergha Jain",
     "branch": "EI",
     "roll_number": "26E1015",
@@ -3300,7 +3432,7 @@
     }
   },
   {
-    "rank": 26,
+    "rank": 27,
     "name": "Anshika Chouhan",
     "branch": "CSBS",
     "roll_number": "26B1112",
@@ -3432,7 +3564,7 @@
     }
   },
   {
-    "rank": 27,
+    "rank": 28,
     "name": "Ayush bundela",
     "branch": "CSE",
     "roll_number": "26C1015",
@@ -3564,7 +3696,7 @@
     }
   },
   {
-    "rank": 28,
+    "rank": 29,
     "name": "Shreyansh Atre",
     "branch": "IT",
     "roll_number": "26I1066",
@@ -3696,7 +3828,7 @@
     }
   },
   {
-    "rank": 29,
+    "rank": 30,
     "name": "Rohit Sharma",
     "branch": "ENTC",
     "roll_number": "26T1157",
@@ -3828,7 +3960,7 @@
     }
   },
   {
-    "rank": 30,
+    "rank": 31,
     "name": "Shrestha Sinha",
     "branch": "CSBS",
     "roll_number": "26B1159",
@@ -3960,7 +4092,7 @@
     }
   },
   {
-    "rank": 31,
+    "rank": 32,
     "name": "Ajay Kaleriya",
     "branch": "CSE",
     "roll_number": "26C1106",
@@ -4092,7 +4224,7 @@
     }
   },
   {
-    "rank": 32,
+    "rank": 33,
     "name": "Sanjana",
     "branch": "IT",
     "roll_number": "26I1163",
@@ -4224,7 +4356,7 @@
     }
   },
   {
-    "rank": 33,
+    "rank": 34,
     "name": "Sajal Agrawal",
     "branch": "ENTC",
     "roll_number": "26T1159",
@@ -4356,7 +4488,7 @@
     }
   },
   {
-    "rank": 34,
+    "rank": 35,
     "name": "Yashraj Ojha",
     "branch": "CSBS",
     "roll_number": "26b1176",
@@ -4488,7 +4620,7 @@
     }
   },
   {
-    "rank": 35,
+    "rank": 36,
     "name": "Divyajyot Kaur Kang",
     "branch": "CIVIL",
     "roll_number": "DE260020",
@@ -4619,7 +4751,7 @@
     }
   },
   {
-    "rank": 36,
+    "rank": 37,
     "name": "Raj Patidar",
     "branch": "IT",
     "roll_number": "26I1055",
@@ -4751,7 +4883,7 @@
     }
   },
   {
-    "rank": 37,
+    "rank": 38,
     "name": "Darshan Chouhan",
     "branch": "IT",
     "roll_number": "26I1118",
@@ -4882,7 +5014,7 @@
     }
   },
   {
-    "rank": 38,
+    "rank": 39,
     "name": "Manyata Jaiswal",
     "branch": "IT",
     "roll_number": "26I1039",
@@ -5010,138 +5142,6 @@
         "Add a Skills section (Content Writing, Social Media, C++, Communication) and Certifications.",
         "Create a Featured section pinning your GDG Content and SIH posts.",
         "Add a Projects section (SIH project / content samples) and bullet points under GDG/E-Cell roles."
-      ]
-    }
-  },
-  {
-    "rank": 39,
-    "name": "Chahak Moolchandani",
-    "branch": "ENTC",
-    "roll_number": "26T1115",
-    "vertical": "Technical",
-    "year": "1st",
-    "linkedin_url": "https://www.linkedin.com/in/chahak-moolchandani-869046208",
-    "treat_statement": "Why My Profile Stands Out:\nTechnical & Problem-Solving:\nHackathon Winner: Secured 3rd place at Code Conquerors, 2nd place in the Hack Club Game Development Competition, and cleared the internal round of Smart India Hackathon (SIH).\nProject Builder: Developed real-world web applications including Railpulse and IET Exam Study Hub to solve practical user challenges.\n\nCore Stack & DSA: Proficient in C++, Object-Oriented Programming (OOP), JavaScript, HTML, CSS, and Linux. Actively practice Data Structures and Algorithms (DSA) on LeetCode and Codeforces.\n\nLeadership & Communication:\nStudent Leadership: Served as Head Girl, leading student initiatives and representing the student body.\nPublic Speaking: Multiple-time debate competition winner with strong presentation and communication skills.",
-    "status": "evaluated",
-    "final_score": 3.4,
-    "persona_scores": {
-      "tech_newbie": 4.2,
-      "normal_college_student": 4.0,
-      "new_to_professional_life": 3.3,
-      "veteran_tech_expert": 2.2
-    },
-    "factor_scores": {
-      "profile_picture": {
-        "tech_newbie": 9,
-        "normal_college_student": 9,
-        "new_to_professional_life": 9,
-        "veteran_tech_expert": 8,
-        "average": 8.8,
-        "visibility": "visible",
-        "evidence": "Real formal headshot wearing a black blazer and white collared shirt against a clean light background; sharp focus, even lighting, clear face."
-      },
-      "banner_image": {
-        "tech_newbie": 0,
-        "normal_college_student": 0,
-        "new_to_professional_life": 0,
-        "veteran_tech_expert": 0,
-        "average": 0.0,
-        "visibility": "visible",
-        "evidence": "Default LinkedIn grey-blue geometric banner (not customized)."
-      },
-      "headline_about_and_posts": {
-        "tech_newbie": 5,
-        "normal_college_student": 6,
-        "new_to_professional_life": 5,
-        "veteran_tech_expert": 4,
-        "average": 5.0,
-        "visibility": "visible",
-        "evidence": "Headline: 'Member Technical at GDG On Campus IET-DAVV' (short, omits branch/stack). About section is absent. Active original posts (2w ago 3rd place Code Conqueror with Resource Manager PDF, 62 reactions, 5 comments; GDGoC posts)."
-      },
-      "featured_section": {
-        "tech_newbie": 0,
-        "normal_college_student": 0,
-        "new_to_professional_life": 0,
-        "veteran_tech_expert": 0,
-        "average": 0.0,
-        "visibility": "visible",
-        "evidence": "Featured section is absent."
-      },
-      "education_section": {
-        "tech_newbie": 7,
-        "normal_college_student": 7,
-        "new_to_professional_life": 6,
-        "veteran_tech_expert": 6,
-        "average": 6.5,
-        "visibility": "visible",
-        "evidence": "IET DAVV Indore BTech E&T (2026–2030) and Carmel Convent School (no dates/grades); official logos present."
-      },
-      "experience_and_projects": {
-        "tech_newbie": 4,
-        "normal_college_student": 4,
-        "new_to_professional_life": 3,
-        "veteran_tech_expert": 2,
-        "average": 3.2,
-        "visibility": "visible",
-        "evidence": "Experience: Member Technical at GDG On Campus IET-DAVV (2 mos, no description). Projects section is absent (despite mentioning Resource Manager in a post)."
-      },
-      "linkedin_activeness": {
-        "tech_newbie": 7,
-        "normal_college_student": 7,
-        "new_to_professional_life": 6,
-        "veteran_tech_expert": 6,
-        "average": 6.5,
-        "visibility": "visible",
-        "evidence": "301 connections, 301 followers; active 2w–3w ago with original posts (50–62 reactions, 5–7 comments)."
-      },
-      "skills_section": {
-        "tech_newbie": 0,
-        "normal_college_student": 0,
-        "new_to_professional_life": 0,
-        "veteran_tech_expert": 0,
-        "average": 0.0,
-        "visibility": "visible",
-        "evidence": "Skills section and Licenses & certifications section are completely absent."
-      }
-    },
-    "persona_impressions": {
-      "tech_newbie": "Chahak has an awesome formal blazer headshot and great hackathon posts! Adding a custom banner and an About section would immediately make her profile feel much more welcoming and complete.",
-      "normal_college_student": "3rd place at Code Conqueror and GDG Technical Member as a 1st-year is impressive, but the profile is missing almost all structured sections—no About, no Skills, no Projects, no Featured, and default banner.",
-      "new_to_professional_life": "Strong headshot and real hackathon win, yet zero listed skills, zero projects, and no About section means recruiters scanning the profile won't see her C++/JS/DSA stack at all.",
-      "veteran_tech_expert": "Great blazer headshot, but the rest of the profile is nearly empty: default banner, no About, no Skills, no Projects, no GitHub links. A hackathon win in a feed post gets buried if it isn't in Projects/Featured."
-    },
-    "strengths": [
-      "Sharp, professional blazer headshot",
-      "3rd place at Code Conqueror Hackathon (62 reactions, 5 comments) with certificate PDF",
-      "GDG On Campus IET-DAVV Technical Member role and 301 connections"
-    ],
-    "improvements": {
-      "tech_newbie": [
-        "Replace the default LinkedIn grey-blue banner with a clean 1584x396 custom tech banner.",
-        "Write a 3-paragraph About section introducing your ENTC branch, coding journey, and hackathon wins.",
-        "Expand your headline to include your branch and core tech stack (e.g., 'ENTC @IET DAVV | C++ & Web Dev')."
-      ],
-      "normal_college_student": [
-        "Add your Code Conqueror 3rd place post and Resource Manager project to a new Featured section.",
-        "Add a Skills section with 10+ skills (C++, OOP, JavaScript, HTML, CSS, Linux, DSA).",
-        "Add your Class 12th/10th dates and grades under Carmel Convent School."
-      ],
-      "new_to_professional_life": [
-        "Create a Projects section and document Resource Manager (plus Railpulse / IET Exam Study Hub) with tech stack and GitHub links.",
-        "Add 2–3 bullet points under your GDG Technical Member role.",
-        "Add your Code Conqueror Hackathon certificate to Licenses & Certifications and Honors & Awards."
-      ],
-      "veteran_tech_expert": [
-        "Put direct GitHub repo and live demo links for Resource Manager and your web apps in Projects and Featured.",
-        "Link your LeetCode/Codeforces profiles if you practice DSA actively.",
-        "Never leave Skills empty when applying for technical roles—list only languages you can code in."
-      ],
-      "priority_top_5": [
-        "Replace the default LinkedIn banner with a custom 1584x396 banner.",
-        "Add a Projects section with Resource Manager (and other web apps) including tech stacks and GitHub links.",
-        "Add a Skills section (C++, JS, HTML, CSS, Linux, OOP) and add your Code Conqueror win to Honors & Certifications.",
-        "Write a clear 3-paragraph About section and expand your headline with your branch and stack.",
-        "Create a Featured section pinning your Code Conqueror 3rd place post and GitHub."
       ]
     }
   },

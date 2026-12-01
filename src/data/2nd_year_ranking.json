@@ -661,6 +661,138 @@
   },
   {
     "rank": 6,
+    "name": "Srishti Solanki",
+    "branch": "CSBS",
+    "roll_number": "N/A",
+    "vertical": "Creatives",
+    "year": "2nd",
+    "linkedin_url": "https://www.linkedin.com/in/srishti-solanki-b7256a38b",
+    "treat_statement": "",
+    "status": "evaluated",
+    "final_score": 5.5,
+    "persona_scores": {
+      "tech_newbie": 5.7,
+      "normal_college_student": 6.3,
+      "new_to_professional_life": 5.8,
+      "veteran_tech_expert": 4.3
+    },
+    "factor_scores": {
+      "profile_picture": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 7.8,
+        "visibility": "visible",
+        "evidence": "Custom profile photo (506x506) present on LinkedIn."
+      },
+      "banner_image": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Default LinkedIn banner (no custom cover photo image present)."
+      },
+      "headline_about_and_posts": {
+        "tech_newbie": 7,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 6,
+        "average": 7.0,
+        "visibility": "visible",
+        "evidence": "Detailed headline covering CSBS, GDG Creatives Co-Lead, Economic Guild Executive, PoArt Club, DSA, C, Python, AI/DS. Multi-paragraph About covering Head Girl, Campus Compass, Tech Unleash 2.0, Python/SQL/web dev. Very active original posts (6d ago Cloud Vision badge, 1mo ago Creatives Co-Lead 95 reactions, Tech Unleash 4.0 filter 54 reactions, SIH 2026 internal round 62 reactions)."
+      },
+      "featured_section": {
+        "tech_newbie": 0,
+        "normal_college_student": 0,
+        "new_to_professional_life": 0,
+        "veteran_tech_expert": 0,
+        "average": 0.0,
+        "visibility": "visible",
+        "evidence": "Featured section is not present on the profile."
+      },
+      "education_section": {
+        "tech_newbie": 8,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 8,
+        "average": 8.2,
+        "visibility": "visible",
+        "evidence": "IET DAVV Indore BTech CSBS (Jul 2025–Jun 2029, Grade: 8.91 CGPA) and Marthoma Academy 12th (2024, Grade: 88%, activities: Badminton, Kho-Kho)."
+      },
+      "experience_and_projects": {
+        "tech_newbie": 8,
+        "normal_college_student": 8,
+        "new_to_professional_life": 7,
+        "veteran_tech_expert": 5,
+        "average": 7.0,
+        "visibility": "visible",
+        "evidence": "Rich Experience across 3 orgs / 5 roles: The Economic Guild (Executive & Ops, 10 mos), GDG On Campus IET-DAVV (Creatives Co-Lead & Creative Team Member, 1 yr 2 mos), The PoArt Club (Team member, 7 mos), plus Indorix PR Volunteering. Dedicated Projects section is absent (Campus Compass, custom event filter, SIH 2026 only in About/posts)."
+      },
+      "linkedin_activeness": {
+        "tech_newbie": 9,
+        "normal_college_student": 9,
+        "new_to_professional_life": 8,
+        "veteran_tech_expert": 7,
+        "average": 8.2,
+        "visibility": "visible",
+        "evidence": "500+ connections, 2,732 followers; very active with frequent original posts (6d, 1mo, 2mo, 6–10mo ago) and strong engagement (11–95 reactions)."
+      },
+      "skills_section": {
+        "tech_newbie": 6,
+        "normal_college_student": 6,
+        "new_to_professional_life": 5,
+        "veteran_tech_expert": 4,
+        "average": 5.2,
+        "visibility": "visible",
+        "evidence": "6 skills listed (top: Executive Management, Executive Team — misaligned with CSBS/Python/DSA/Creatives in headline); 1 Google certification (Analyze Images with Cloud Vision API Skill Badge, Nov 2026)."
+      }
+    },
+    "persona_impressions": {
+      "tech_newbie": "Srishti has an awesome 2,732-follower network, 8.91 CGPA, and tons of leadership roles! Adding a custom banner and a Featured section will make her profile look even more complete.",
+      "normal_college_student": "Super strong 2nd-year profile—8.91 CGPA, GDG Creatives Co-Lead, Economic Guild Executive, SIH 2026 internal round, and 95 reactions on her posts. Just needs a custom banner, Projects, and Featured.",
+      "new_to_professional_life": "Great leadership progression and consistent engagement. However, the default banner, no Featured section, zero entries in Projects, and top skills showing 'Executive Team' instead of Python/SQL/Creatives hold it back.",
+      "veteran_tech_expert": "Impressive 2,732 followers and 8.91 CGPA, yet for a 2nd-year claiming 'DSA & Problem Solving | C | Python | AI & Data Science | Project Development', having zero Projects, no GitHub link, no Featured section, a default banner, and only 6 skills led by 'Executive Management' is a major technical gap."
+    },
+    "strengths": [
+      "Strong 2nd-year academics (8.91 CGPA in CSBS, 88% in 12th) and 2,732 followers (500+ connections)",
+      "Extensive leadership across 3 campus orgs (GDG Creatives Co-Lead, Economic Guild Executive, PoArt Club) + Indorix Volunteering",
+      "Consistent original posting (6d–2mo ago, up to 95 reactions) and Google Cloud Vision API Skill Badge"
+    ],
+    "improvements": {
+      "tech_newbie": [
+        "Replace the default LinkedIn banner with a custom 1584x396 banner showcasing your CSBS + GDG Creatives Co-Lead identity.",
+        "Create a Featured section pinning your GDG Creatives Co-Lead post, Tech Unleash 4.0 filter post, and SIH 2026 post.",
+        "Shorten your headline slightly so it doesn't pack 8 separate items."
+      ],
+      "normal_college_student": [
+        "Move Campus Compass, your Tech Unleash 4.0 custom filter, and your SIH 2026 Command & Ctrl project into a dedicated Projects section.",
+        "Add 2–3 bullet points under GDG Creatives Co-Lead and The Economic Guild Executive.",
+        "Add your SIH 2026 internal round clearance and school Head Girl role to Honors & Awards."
+      ],
+      "new_to_professional_life": [
+        "Reorder and expand Skills from 6 to 12+ so Python, SQL, C, DSA, Web Development, and Creative Direction appear at the top instead of 'Executive Team'.",
+        "Attach clickable GitHub repo or live demo links to Campus Compass and your Tech Unleash filter.",
+        "Fix minor capitalization ('Marthoma academy') in Education."
+      ],
+      "veteran_tech_expert": [
+        "Back up 'C | Python | AI & Data Science | Project Development' in your headline with real GitHub repos in Projects and Featured—prose mentions aren't enough.",
+        "Never leave a default banner on an otherwise active 2,700+ follower profile, especially as Creatives Co-Lead.",
+        "Add measurable outcomes to your 5 Experience roles."
+      ],
+      "priority_top_5": [
+        "Replace the default LinkedIn banner with a custom 1584x396 banner.",
+        "Add Campus Compass, Tech Unleash 4.0 custom filter, and SIH 2026 to a dedicated Projects section with GitHub/demo links.",
+        "Create a Featured section pinning your top posts, GitHub, and creative/tech work.",
+        "Expand Skills from 6 to 12+ and pin Python, SQL, DSA, and Creative Direction ahead of 'Executive Team'.",
+        "Add bullet-point metrics under GDG Creatives Co-Lead and The Economic Guild Executive, and tighten your headline."
+      ]
+    }
+  },
+  {
+    "rank": 7,
     "name": "Vansh Abroal",
     "branch": "CSBS",
     "roll_number": "25B3166",
@@ -792,7 +924,7 @@
     }
   },
   {
-    "rank": 7,
+    "rank": 8,
     "name": "Vansh Kewate",
     "branch": "EI",
     "roll_number": "25E3070/DE25307",
@@ -924,7 +1056,7 @@
     }
   },
   {
-    "rank": 8,
+    "rank": 9,
     "name": "Abhinav Chaurasiya",
     "branch": "EI",
     "roll_number": "25E3005/DE25242",
@@ -1056,7 +1188,7 @@
     }
   },
   {
-    "rank": 9,
+    "rank": 10,
     "name": "Heer Adwani",
     "branch": "CSE",
     "roll_number": "DE25142",
@@ -1188,7 +1320,7 @@
     }
   },
   {
-    "rank": 10,
+    "rank": 11,
     "name": "Arshita Singhwane",
     "branch": "CSE",
     "roll_number": "DE25107",
@@ -1320,7 +1452,7 @@
     }
   },
   {
-    "rank": 11,
+    "rank": 12,
     "name": "Rudra Borana",
     "branch": "CSE",
     "roll_number": "25C3057",
@@ -1451,7 +1583,7 @@
     }
   },
   {
-    "rank": 12,
+    "rank": 13,
     "name": "Yatharth Anand",
     "branch": "MECH",
     "roll_number": "25m3077, de25710",
