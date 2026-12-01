@@ -1,4 +1,5 @@
 import { useState, type CSSProperties, type ReactNode } from "react";
+import { useLocation } from "react-router-dom";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import {
   Sheet,
@@ -7,10 +8,17 @@ import {
   SheetHeader,
   SheetTitle,
 } from "@/components/ui/sheet";
+import { PencilFilter } from "@/components/sketch";
+import { Margin } from "@/components/doodles/Margin";
+import { PencilCursor } from "@/components/fx/PencilCursor";
+import { TapMarks } from "@/components/fx/TapMarks";
 import { AnimatedBackground } from "@/components/layout/AnimatedBackground";
 import { AppSidebar } from "@/components/layout/AppSidebar";
 import { MobileTopBar } from "@/components/layout/MobileTopBar";
 import { SidebarPanelContent } from "@/components/layout/SidebarPanelContent";
+import { SpiralBinding } from "@/components/layout/SpiralBinding";
+import { useCalm } from "@/context/CalmContext";
+import { useYear } from "@/context/YearContext";
 
 const SIDEBAR_STORAGE_KEY = "profile-wars-sidebar-open";
 
@@ -19,6 +27,9 @@ export function AppShell({
 }: {
   children: (openMobileDrawer: () => void) => ReactNode;
 }) {
+  const { year } = useYear();
+  const { calmMode } = useCalm();
+  const location = useLocation();
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(() => {
     try {
       const saved = localStorage.getItem(SIDEBAR_STORAGE_KEY);
@@ -50,7 +61,11 @@ export function AppShell({
       }
       className="relative min-h-[100dvh] w-full overflow-x-hidden bg-transparent"
     >
-      <AnimatedBackground />
+      <PencilFilter />
+      <AnimatedBackground calmMode={calmMode} />
+      <Margin year={year} routeKey={location.pathname} calmMode={calmMode} />
+      <PencilCursor calmMode={calmMode} />
+      <TapMarks />
 
       <div className="relative z-10 flex min-h-[100dvh] w-full">
         <nav aria-label="Participant rankings sidebar" className="hidden md:block">
@@ -62,10 +77,11 @@ export function AppShell({
         <Sheet open={drawerOpen} onOpenChange={setDrawerOpen}>
           <SheetContent
             side="left"
-            className="flex h-[100dvh] w-[min(88vw,340px)] flex-col border-r border-white/10 bg-[#080a12]/95 p-0 backdrop-blur-xl"
+            className="relative flex h-[100dvh] w-[min(88vw,340px)] flex-col border-r-2 border-[var(--graphite)] bg-[var(--paper-card)] p-0 text-[var(--graphite)]"
           >
-            <SheetHeader className="shrink-0 border-b border-white/10 px-4 py-3 text-left">
-              <SheetTitle className="text-sm font-semibold text-zinc-100">
+            <SpiralBinding count={15} />
+            <SheetHeader className="shrink-0 border-b-[1.5px] border-dashed border-[var(--graphite)]/25 px-4 py-3 pl-6 text-left">
+              <SheetTitle className="font-display text-xl text-[var(--graphite)]">
                 Profile Palette
               </SheetTitle>
               <SheetDescription className="sr-only">
@@ -79,9 +95,9 @@ export function AppShell({
         </Sheet>
 
         <SidebarInset className="min-w-0 flex-1 bg-transparent pt-16 md:pt-0">
-          <main className="relative flex min-h-[100dvh] w-full flex-1 flex-col">
+          <div className="relative flex min-h-[100dvh] w-full flex-1 flex-col">
             {children(() => setDrawerOpen(true))}
-          </main>
+          </div>
         </SidebarInset>
       </div>
     </SidebarProvider>

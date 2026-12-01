@@ -1,13 +1,19 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/geist";
-
-@custom-variant dark (&:is(.dark *));
+@import "@fontsource/caveat-brush";
+@import "@fontsource/patrick-hand";
+@import "@fontsource/reenie-beanie";
+@import "@fontsource/atkinson-hyperlegible/400.css";
+@import "@fontsource/atkinson-hyperlegible/700.css";
 
 @theme inline {
-  --font-heading: var(--font-sans);
-  --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Caveat Brush", cursive, sans-serif;
+  --font-heading: "Caveat Brush", cursive, sans-serif;
+  --font-sans: "Patrick Hand", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
+  --font-margin: "Reenie Beanie", cursive, sans-serif;
+
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -34,60 +40,148 @@
   --color-card: var(--card);
   --color-foreground: var(--foreground);
   --color-background: var(--background);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 5px;
+  --radius-xl: 6px;
+  --radius-2xl: 6px;
+  --radius-3xl: 6px;
+  --radius-4xl: 6px;
 }
 
-:root,
-.dark {
-  --background: #05060a;
-  --foreground: #f4f4f7;
-  --card: rgba(14, 16, 26, 0.78);
-  --card-foreground: #f4f4f7;
-  --popover: #0d0f18;
-  --popover-foreground: #f4f4f7;
-  --primary: #8b5cf6;
-  --primary-foreground: #faf8ff;
-  --secondary: rgba(255, 255, 255, 0.06);
-  --secondary-foreground: #e4e4ec;
-  --muted: rgba(255, 255, 255, 0.05);
-  --muted-foreground: #a1a1b5;
-  --accent: rgba(139, 92, 246, 0.16);
-  --accent-foreground: #f4f4f7;
-  --destructive: #ef4444;
-  --border: rgba(255, 255, 255, 0.09);
-  --input: rgba(255, 255, 255, 0.12);
-  --ring: #8b5cf6;
-  --radius: 0.75rem;
-  --sidebar: rgba(8, 10, 18, 0.9);
-  --sidebar-foreground: #e4e4ec;
-  --sidebar-primary: #8b5cf6;
-  --sidebar-primary-foreground: #faf8ff;
-  --sidebar-accent: rgba(139, 92, 246, 0.16);
-  --sidebar-accent-foreground: #f4f4f7;
-  --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #8b5cf6;
+:root {
+  /* Paper & Graph Palette */
+  --paper: #eaf4df;
+  --paper-card: #fbfaf1;
+  --paper-card-alt: #f4f1e2;
+  --grid-minor: rgba(88, 150, 96, 0.16);
+  --grid-major: rgba(54, 120, 70, 0.28);
+  --graphite: #171c19;
+  --graphite-soft: #3f4943;
+  --pencil-red: #d9483b;
+  --pencil-blue: #2f6fd6;
+  --highlighter: #ffe45c;
+  --tape: rgba(255, 224, 120, 0.72);
 
-  /* Podium metallic tokens */
-  --podium-gold: #f5c542;
-  --podium-silver: #d4dce8;
-  --podium-bronze: #d98245;
+  /* Dark Accessible Colored Text Tokens (>= 4.5:1 on --paper-card) */
+  --text-blue: #1f4fb0;
+  --text-pink: #a82570;
+  --text-violet: #5530a8;
+  --text-orange: #a85200;
+  --text-red: #b3261e;
+
+  /* Persona Pencil Colors (fills and strokes only) */
+  --persona-newbie: #2f6fd6;
+  --persona-newbie-note: #e6f0fc;
+  --persona-student: #e0489a;
+  --persona-student-note: #fce8f3;
+  --persona-junior: #7a4fd1;
+  --persona-junior-note: #efeafc;
+  --persona-veteran: #f08a1c;
+  --persona-veteran-note: #fef3dc;
+
+  /* Podium Metals */
+  --metal-gold: #f2b705;
+  --metal-silver: #aeb8c4;
+  --metal-bronze: #c9763a;
+
+  /* Default Year Theme (1st Year: Fire) */
+  --year-accent: #e8531f;
+  --year-accent-soft: #ffd2b0;
+  --year-tape: rgba(255, 218, 125, 0.85);
+
+  /* Remapped shadcn tokens */
+  --background: var(--paper);
+  --foreground: var(--graphite);
+  --card: var(--paper-card);
+  --card-foreground: var(--graphite);
+  --popover: var(--paper-card);
+  --popover-foreground: var(--graphite);
+  --primary: var(--year-accent);
+  --primary-foreground: #fbfaf1;
+  --secondary: var(--paper-card-alt);
+  --secondary-foreground: var(--graphite);
+  --muted: var(--paper-card-alt);
+  --muted-foreground: var(--graphite-soft);
+  --accent: var(--year-accent-soft);
+  --accent-foreground: var(--graphite);
+  --destructive: var(--text-red);
+  --border: rgba(23, 28, 25, 0.25);
+  --input: rgba(23, 28, 25, 0.28);
+  --ring: var(--year-accent);
+  --radius: 4px;
+  --sidebar: var(--paper-card);
+  --sidebar-foreground: var(--graphite);
+  --sidebar-primary: var(--year-accent);
+  --sidebar-primary-foreground: #fbfaf1;
+  --sidebar-accent: var(--year-accent-soft);
+  --sidebar-accent-foreground: var(--graphite);
+  --sidebar-border: rgba(23, 28, 25, 0.22);
+  --sidebar-ring: var(--year-accent);
+}
+
+:root[data-year="1st"] {
+  --year-accent: #e8531f;
+  --year-accent-soft: #ffd2b0;
+  --year-tape: rgba(255, 218, 125, 0.85);
+}
+
+:root[data-year="2nd"] {
+  --year-accent: #2b7bd4;
+  --year-accent-soft: #bfe0fa;
+  --year-tape: rgba(178, 218, 250, 0.85);
+}
+
+:root[data-year="3rd"] {
+  --year-accent: #1b1b24;
+  --year-accent-soft: #d6d3ee;
+  --year-tape: rgba(212, 212, 222, 0.85);
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border;
+  }
+  *:focus-visible {
+    outline: 2px dashed var(--year-accent);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--paper-card);
   }
   html,
   body {
     @apply bg-background text-foreground font-sans;
+    font-size: 16px;
+    line-height: 1.5;
     min-height: 100dvh;
     overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-margin {
+  font-family: var(--font-margin);
+}
+
+.prose-sketch {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  max-width: 68ch;
+  color: var(--graphite);
+}
+
+@media (min-width: 768px) {
+  .prose-sketch {
+    font-size: 17px;
   }
 }
 
@@ -95,28 +189,64 @@
   font-variant-numeric: tabular-nums;
 }
 
-@keyframes podium-shimmer {
+.paper-shadow {
+  box-shadow: 0 2px 0 rgba(23, 28, 25, 0.14);
+}
+
+/* Flowing Green Graph Paper Animations (30% slower, 8px sway) */
+@keyframes graph-drift-a {
   0% {
-    transform: translateX(-120%) skewX(-20deg);
+    transform: translate3d(0, 0, 0);
   }
   100% {
-    transform: translateX(220%) skewX(-20deg);
+    transform: translate3d(-120px, -120px, 0);
   }
 }
 
-@keyframes podium-breathe {
+@keyframes graph-drift-a-mobile {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100px, -100px, 0);
+  }
+}
+
+@keyframes graph-drift-b {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(192px, 192px, 0);
+  }
+}
+
+@keyframes graph-sway {
   0%,
   100% {
-    opacity: 0.45;
+    transform: translate3d(-8px, 0, 0);
   }
   50% {
-    opacity: 0.9;
+    transform: translate3d(8px, 0, 0);
+  }
+}
+
+/* Water wave scroll */
+@keyframes wave-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-podium-shimmer,
-  .animate-podium-breathe {
+  .animate-graph-a,
+  .animate-graph-a-mobile,
+  .animate-graph-b,
+  .animate-graph-sway,
+  .animate-wave-scroll {
     animation: none !important;
   }
 }

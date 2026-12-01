@@ -1,6 +1,7 @@
 import { memo } from "react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
+import { Stamp } from "@/components/sketch";
+import { DoodleArrowRight } from "@/components/doodles/icons";
 import { getInitials } from "@/data/profiles";
 import { cn } from "@/lib/utils";
 import type { ProfileRecord } from "@/types/profile";
@@ -11,17 +12,11 @@ interface ProfileListItemProps {
   onSelect: (profile: ProfileRecord) => void;
 }
 
-function getRankBadgeClass(rank: number): string {
-  if (rank === 1) {
-    return "border-amber-400/50 bg-amber-400/20 text-amber-200";
-  }
-  if (rank === 2) {
-    return "border-slate-300/45 bg-slate-300/15 text-slate-200";
-  }
-  if (rank === 3) {
-    return "border-orange-400/50 bg-orange-400/20 text-orange-200";
-  }
-  return "border-white/10 bg-white/[0.05] text-muted-foreground";
+function getRankColor(rank: number): string | null {
+  if (rank === 1) return "var(--metal-gold)";
+  if (rank === 2) return "var(--metal-silver)";
+  if (rank === 3) return "var(--metal-bronze)";
+  return null;
 }
 
 export const ProfileListItem = memo(function ProfileListItem({
@@ -30,55 +25,77 @@ export const ProfileListItem = memo(function ProfileListItem({
   onSelect,
 }: ProfileListItemProps) {
   const isUnreachable = profile.status === "unreachable";
+  const rankColor = getRankColor(profile.rank);
 
   return (
     <button
       type="button"
       onClick={() => onSelect(profile)}
-      style={{ contentVisibility: "auto", containIntrinsicSize: "56px" }}
+      style={{ contentVisibility: "auto", containIntrinsicSize: "58px" }}
       className={cn(
-        "group flex min-h-[52px] w-full items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        "group relative flex min-h-[56px] w-full items-center gap-2.5 border-b border-[var(--pencil-blue)]/10 px-2 py-2 text-left transition-colors",
         isActive
-          ? "border-primary/50 bg-primary/15 text-foreground"
-          : "border-transparent bg-transparent text-zinc-200 hover:border-white/10 hover:bg-white/[0.05]",
+          ? "bg-[var(--year-accent-soft)] text-[var(--graphite)]"
+          : "bg-[var(--paper-card)] text-[var(--graphite)] hover:bg-[var(--year-accent-soft)]/45",
       )}
     >
-      <span
-        className={cn(
-          "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-bold tabular-nums",
-          getRankBadgeClass(profile.rank),
-        )}
-      >
-        {profile.rank}
-      </span>
+      {isActive && (
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-1 bottom-0 h-[2.5px]"
+          style={{ backgroundColor: "var(--year-accent)" }}
+        />
+      )}
 
-      <Avatar className="h-8 w-8 shrink-0 border border-white/10">
+      {rankColor ? (
+        <span
+          style={{ borderColor: rankColor, color: "var(--graphite)" }}
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 bg-[var(--paper-card)] font-display text-[18px] font-bold tabular-nums"
+        >
+          {profile.rank}
+        </span>
+      ) : (
+        <span className="flex h-7 w-7 shrink-0 items-center justify-center font-display text-[18px] tabular-nums text-[var(--graphite-soft)]">
+          {profile.rank}
+        </span>
+      )}
+
+      <Avatar className="h-8 w-8 shrink-0 border-[1.5px] border-[var(--graphite)] bg-[var(--paper-card-alt)]">
         {profile.profile_image_url && (
           <AvatarImage src={profile.profile_image_url} alt={profile.name} />
         )}
-        <AvatarFallback className="bg-white/[0.08] text-xs font-medium text-zinc-200">
+        <AvatarFallback className="bg-[var(--paper-card-alt)] font-body text-[14px] font-bold text-[var(--graphite)]">
           {getInitials(profile.name)}
         </AvatarFallback>
       </Avatar>
 
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-1.5">
-          <span className="truncate text-sm font-medium leading-tight">
+          {isActive && (
+            <DoodleArrowRight
+              className="h-4 w-4 shrink-0"
+              style={{ color: "var(--year-accent)" }}
+            />
+          )}
+          <span className="truncate text-[18px] font-normal leading-tight text-[var(--graphite)]">
             {profile.name}
           </span>
           {isUnreachable && (
-            <Badge
-              variant="destructive"
-              className="h-4 px-1.5 text-[10px] font-medium"
+            <Stamp
+              seed={`unreach-${profile.id}`}
+              color="var(--text-red)"
+              className="px-1.5 py-0 text-[14px]"
             >
               Unreachable
-            </Badge>
+            </Stamp>
           )}
         </div>
-        <p className="truncate text-xs text-muted-foreground">{profile.branch}</p>
+        <p className="truncate font-body text-[14px] text-[var(--graphite-soft)]">
+          {profile.branch}
+        </p>
       </div>
 
-      <span className="shrink-0 text-sm font-semibold tabular-nums text-zinc-100">
+      <span className="shrink-0 rounded-[50%_46%_52%_48%] border-[1.8px] border-[var(--graphite)] bg-[var(--paper-card)] px-2.5 py-0.5 text-[16px] font-semibold tabular-nums text-[var(--graphite)]">
         {profile.final_score.toFixed(1)}
       </span>
     </button>

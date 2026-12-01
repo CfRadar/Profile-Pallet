@@ -1,169 +1,154 @@
-import { Crown } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { m, useReducedMotion } from "motion/react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { CountingNumber } from "@/components/animate-ui/primitives/texts/counting-number";
-import { PodiumEffects } from "@/components/podium/PodiumEffects";
+import { SketchBox } from "@/components/sketch";
+import { IllustratedPedestal } from "@/components/podium/IllustratedPedestal";
+import { Nameplate } from "@/components/podium/Nameplate";
+import { OrbitCanvas } from "@/components/podium/OrbitCanvas";
 import { getInitials } from "@/data/profiles";
+import { useIsMobile } from "@/hooks/useIsMobile";
+import { seededTilt } from "@/lib/seed";
 import { cn } from "@/lib/utils";
-import type { ProfileRecord } from "@/types/profile";
+import type { ProfileRecord, YearKey } from "@/types/profile";
 
 interface PodiumColumnProps {
   profile: ProfileRecord;
   rank: 1 | 2 | 3;
+  year: YearKey;
+  effectsPaused: boolean;
+  staticPose: boolean;
   onSelect: (profile: ProfileRecord) => void;
 }
 
-const RANK_CONFIG: Record<
-  1 | 2 | 3,
-  {
-    delay: number;
-    heightClass: string;
-    gradientClass: string;
-    ringClass: string;
-    badgeClass: string;
-    label: string;
-  }
-> = {
-  3: {
-    delay: 0,
-    heightClass: "h-[168px] sm:h-[210px] md:h-[230px]",
-    gradientClass:
-      "border-orange-400/35 bg-gradient-to-b from-orange-500/25 via-amber-900/20 to-[#140d08]/90",
-    ringClass: "border-orange-300/60 ring-2 ring-orange-400/20",
-    badgeClass: "bg-orange-400/20 text-orange-200 border-orange-400/40",
-    label: "3rd",
-  },
-  2: {
-    delay: 0.15,
-    heightClass: "h-[205px] sm:h-[255px] md:h-[280px]",
-    gradientClass:
-      "border-slate-300/35 bg-gradient-to-b from-slate-300/22 via-slate-700/20 to-[#0e111a]/90",
-    ringClass: "border-slate-200/60 ring-2 ring-slate-300/20",
-    badgeClass: "bg-slate-300/20 text-slate-100 border-slate-300/40",
-    label: "2nd",
-  },
-  1: {
-    delay: 0.3,
-    heightClass: "h-[246px] sm:h-[305px] md:h-[336px]",
-    gradientClass:
-      "border-amber-300/50 bg-gradient-to-b from-amber-400/30 via-amber-700/20 to-[#151107]/92",
-    ringClass: "border-amber-300/80 ring-4 ring-amber-400/25",
-    badgeClass: "bg-amber-400/25 text-amber-100 border-amber-300/50",
-    label: "1st",
-  },
+const RANK_WIDTH_CLASS: Record<1 | 2 | 3, string> = {
+  1: "w-[98px] sm:w-[178px] md:w-[196px]",
+  2: "w-[92px] sm:w-[168px] md:w-[184px]",
+  3: "w-[88px] sm:w-[158px] md:w-[172px]",
 };
 
-export function PodiumColumn({ profile, rank, onSelect }: PodiumColumnProps) {
+export function PodiumColumn({
+  profile,
+  rank,
+  year,
+  effectsPaused,
+  staticPose,
+  onSelect,
+}: PodiumColumnProps) {
   const reduceMotion = useReducedMotion();
-  const cfg = RANK_CONFIG[rank];
+  const isMobile = useIsMobile();
+  const stageRef = useRef<HTMLDivElement>(null);
+  const [stageSize, setStageSize] = useState<{ w: number; h: number }>({
+    w: rank === 1 ? 220 : rank === 2 ? 194 : 172,
+    h: rank === 1 ? 310 : rank === 2 ? 275 : 245,
+  });
+  const [isCompact, setIsCompact] = useState(false);
 
-  const columnTransition = reduceMotion
-    ? { duration: 0.2 }
-    : {
-        type: "spring" as const,
-        stiffness: 260,
-        damping: 22,
-        delay: cfg.delay,
-      };
+  useEffect(() => {
+    const checkCompact = () => setIsCompact(window.innerWidth < 380);
+    checkCompact();
+    window.addEventListener("resize", checkCompact);
+    return () => window.removeEventListener("resize", checkCompact);
+  }, []);
 
-  const avatarTransition = reduceMotion
-    ? { duration: 0.2 }
-    : {
-        type: "spring" as const,
-        stiffness: 320,
-        damping: 20,
-        delay: cfg.delay + 0.18,
-      };
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver((entries) => {
+      const entry = entries[0];
+      if (!entry) return;
+      const { width, height } = entry.contentRect;
+      if (width > 0 && height > 0) {
+        setStageSize({ w: Math.round(width), h: Math.round(height) });
+      }
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  const d0 = rank === 3 ? 0 : rank === 2 ? 0.14 : 0.28;
+  const polaroidTilt = isMobile ? 0 : seededTilt(`polaroid-${profile.id}`, 0.5);
 
   return (
     <m.button
       type="button"
       onClick={() => onSelect(profile)}
-      whileHover={reduceMotion ? undefined : { y: -4, scale: 1.03 }}
-      whileTap={reduceMotion ? undefined : { scale: 0.98 }}
+      whileHover={staticPose || reduceMotion ? undefined : { y: -4, scale: 1.03 }}
+      whileTap={staticPose || reduceMotion ? undefined : { scale: 0.98 }}
       transition={{ type: "spring", stiffness: 420, damping: 28 }}
-      aria-label={`Rank ${rank}: ${profile.name}, ${profile.branch}, score ${profile.final_score.toFixed(1)} out of 10. View details.`}
-      className="group flex min-w-0 flex-1 flex-col items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded-2xl"
+      className={cn(
+        "group relative flex shrink-0 flex-col items-center focus-visible:outline-none",
+        RANK_WIDTH_CLASS[rank],
+      )}
     >
-      {/* Avatar & Crown */}
-      <m.div
-        initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -18, scale: 0.9 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={avatarTransition}
-        className="relative mb-2.5 flex flex-col items-center sm:mb-3"
+      <span className="sr-only">View details for </span>
+      {/* Visual Stage: OrbitCanvas (back & front) + Avatar + Illustrated Pedestal */}
+      <div
+        ref={stageRef}
+        className="relative flex w-full flex-col items-center pt-2"
       >
-        {rank === 1 && (
-          <m.div
-            aria-hidden="true"
-            animate={reduceMotion ? undefined : { y: [0, -4, 0] }}
-            transition={{ duration: 2.6, repeat: Infinity, ease: "easeInOut" }}
-            className="mb-1 text-amber-300 drop-shadow"
-          >
-            <Crown className="h-5 w-5 sm:h-6 sm:w-6" />
-          </m.div>
-        )}
+        <OrbitCanvas
+          year={year}
+          rank={rank}
+          isMobile={isMobile}
+          isCompact={isCompact}
+          paused={effectsPaused || staticPose}
+          width={stageSize.w}
+          height={stageSize.h}
+        />
 
-        <Avatar
-          className={cn(
-            "h-12 w-12 border-2 transition-transform sm:h-16 sm:w-16 md:h-[72px] md:w-[72px]",
-            cfg.ringClass,
-          )}
+        {/* Step 7: Polaroid Avatar resting on eraser cap */}
+        <m.div
+          initial={staticPose ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: -14, scale: 0.92 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={
+            staticPose
+              ? { duration: 0 }
+              : { type: "spring", stiffness: 320, damping: 20, delay: d0 + 0.16 }
+          }
+          style={{ transform: `rotate(${polaroidTilt}deg)` }}
+          className="relative z-20 -mb-2 sm:-mb-3"
         >
-          {profile.profile_image_url && (
-            <AvatarImage src={profile.profile_image_url} alt={profile.name} />
-          )}
-          <AvatarFallback className="bg-[#121424] text-sm font-bold text-zinc-100 sm:text-base">
-            {getInitials(profile.name)}
-          </AvatarFallback>
-        </Avatar>
-      </m.div>
-
-      {/* Column Body */}
-      <m.div
-        initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 42 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={columnTransition}
-        className={cn(
-          "relative flex w-full flex-col items-center justify-between rounded-2xl border px-2 py-3 text-center backdrop-blur-md sm:px-4 sm:py-5",
-          cfg.heightClass,
-          cfg.gradientClass,
-        )}
-      >
-        <PodiumEffects rank={rank} />
-
-        <div className="relative z-10 flex w-full flex-col items-center gap-1.5">
-          <span
-            className={cn(
-              "inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider sm:text-xs",
-              cfg.badgeClass,
-            )}
+          <SketchBox
+            seed={`polaroid-${profile.id}`}
+            edge="cut"
+            tape="top"
+            fill="solid-paper"
+            paperColor="var(--paper-card)"
+            strokeWidth={1.7}
+            className="p-1 pb-2 sm:p-1.5 sm:pb-3"
           >
-            {cfg.label}
-          </span>
+            <Avatar className="h-12 w-12 rounded-[2px] border border-[var(--graphite)]/70 sm:h-16 sm:w-16 md:h-20 md:w-20">
+              {profile.profile_image_url && (
+                <AvatarImage src={profile.profile_image_url} alt={profile.name} />
+              )}
+              <AvatarFallback className="rounded-[2px] bg-[var(--paper-card-alt)] font-display text-base font-bold text-[var(--graphite)] sm:text-xl">
+                {getInitials(profile.name)}
+              </AvatarFallback>
+            </Avatar>
+          </SketchBox>
+        </m.div>
 
-          <h2 className="mt-1 w-full truncate text-xs font-semibold text-white sm:text-base md:text-lg">
-            {profile.name}
-          </h2>
-        </div>
+        {/* Faceted Cel-Shaded Pedestal */}
+        <IllustratedPedestal
+          year={year}
+          rank={rank}
+          compact={isCompact}
+          staticPose={staticPose}
+        />
+      </div>
 
-        <div className="relative z-10 flex w-full flex-col items-center gap-1">
-          <div className="flex items-baseline gap-0.5 tabular-nums">
-            <CountingNumber
-              number={profile.final_score}
-              fromNumber={0}
-              decimalPlaces={1}
-              delay={Math.round((cfg.delay + 0.15) * 1000)}
-              className="text-xl font-extrabold tracking-tight text-white sm:text-3xl md:text-4xl"
-            />
-            <span className="text-[11px] font-medium text-zinc-300/80 sm:text-xs">
-              /10
-            </span>
-          </div>
-
-          <span className="max-w-full truncate rounded-md bg-black/25 px-2 py-0.5 text-[10px] font-medium text-zinc-200/90 sm:text-xs">
-            {profile.branch}
-          </span>
-        </div>
+      {/* Taped Opaque Nameplate */}
+      <m.div
+        initial={staticPose ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: 10, scale: 0.94 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        transition={
+          staticPose
+            ? { duration: 0 }
+            : { type: "spring", stiffness: 340, damping: 22, delay: d0 + 0.24 }
+        }
+        className="w-full flex justify-center"
+      >
+        <Nameplate profile={profile} rank={rank} />
       </m.div>
     </m.button>
   );

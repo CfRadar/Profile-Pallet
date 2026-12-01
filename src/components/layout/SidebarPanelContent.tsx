@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
-import { Home } from "lucide-react";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
+import { Highlighter, SketchCircle, SketchLine } from "@/components/sketch";
+import { DoodleHome } from "@/components/doodles/icons";
 import { YearSwitcher } from "@/components/list/YearSwitcher";
 import { SearchBox } from "@/components/list/SearchBox";
 import { ProfileList } from "@/components/list/ProfileList";
@@ -46,34 +46,57 @@ export function SidebarPanelContent({ onNavigate }: SidebarPanelContentProps) {
   };
 
   return (
-    <div className="flex h-full min-h-0 flex-col gap-3 p-3">
+    <div
+      className="flex h-full min-h-0 flex-col gap-3 p-3 pl-5"
+      style={{
+        backgroundImage:
+          "repeating-linear-gradient(to bottom, transparent 0px, transparent 31px, rgba(47, 111, 214, 0.06) 32px)",
+      }}
+    >
       <Button
         type="button"
-        variant={isHome ? "default" : "secondary"}
+        variant="ghost"
         onClick={handleHome}
         className={cn(
-          "min-h-[44px] w-full justify-start gap-2.5 rounded-xl font-medium",
-          isHome
-            ? "bg-primary text-primary-foreground shadow-sm"
-            : "border border-white/10 bg-white/[0.04] text-zinc-200 hover:bg-white/[0.08]",
+          "relative min-h-[44px] w-full justify-start gap-2.5 rounded-[4px] border-2 border-[var(--graphite)] bg-[var(--paper-card)] px-3 text-[18px] font-normal text-[var(--graphite)] hover:bg-[var(--year-accent-soft)]/50",
+          isHome && "bg-[var(--year-accent-soft)]",
         )}
       >
-        <Home className="h-4 w-4 shrink-0" aria-hidden="true" />
-        <span>Home (Podium)</span>
+        {isHome && (
+          <SketchCircle
+            seed="home-btn-circle"
+            color="var(--year-accent)"
+            strokeWidth={2}
+          />
+        )}
+        <DoodleHome
+          className="h-5 w-5 shrink-0"
+          style={{ color: isHome ? "var(--year-accent)" : "var(--graphite)" }}
+        />
+        {isHome ? (
+          <Highlighter color="var(--highlighter)">Home (Podium)</Highlighter>
+        ) : (
+          <span>Home (Podium)</span>
+        )}
       </Button>
 
       <YearSwitcher year={year} onChange={setYear} />
 
       <SearchBox value={search} onChange={setSearch} />
 
-      <div className="flex items-center justify-between px-1 text-xs text-muted-foreground">
-        <span>{year} Year Ranking</span>
-        <span className="tabular-nums">
+      <div className="flex items-center justify-between px-1 font-body text-[14px] text-[var(--graphite-soft)]">
+        <span>{year} year list</span>
+        <span className="tabular-nums font-bold">
           {filtered.length} / {yearProfiles.length}
         </span>
       </div>
 
-      <Separator className="bg-white/10" />
+      <SketchLine
+        seed="sidebar-divider"
+        color="rgba(37, 43, 39, 0.35)"
+        strokeWidth={1.4}
+        className="h-2 shrink-0"
+      />
 
       <ProfileList
         year={year}

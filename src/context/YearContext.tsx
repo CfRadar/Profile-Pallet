@@ -1,4 +1,10 @@
-import { createContext, useContext, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  type ReactNode,
+} from "react";
 import type { YearKey } from "@/types/profile";
 
 interface YearContextValue {
@@ -10,6 +16,10 @@ const YearContext = createContext<YearContextValue | undefined>(undefined);
 
 export function YearProvider({ children }: { children: ReactNode }) {
   const [year, setYear] = useState<YearKey>("1st");
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-year", year);
+  }, [year]);
 
   return (
     <YearContext.Provider value={{ year, setYear }}>

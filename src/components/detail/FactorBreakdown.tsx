@@ -1,8 +1,11 @@
 import { useState } from "react";
-import { ChevronDown, Eye, EyeOff } from "lucide-react";
-import { m, useReducedMotion } from "motion/react";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
+import { SketchBox, Scribble } from "@/components/sketch";
+import {
+  DoodleCheck,
+  DoodleChevron,
+  DoodleEye,
+  DoodleEyeOff,
+} from "@/components/doodles/icons";
 import {
   FACTOR_META,
   type FactorKey,
@@ -26,8 +29,29 @@ const FACTOR_ORDER: FactorKey[] = [
   "skills_section",
 ];
 
+function DrawnCheckbox({ score }: { score: number }) {
+  return (
+    <span
+      aria-hidden="true"
+      className="relative flex h-6 w-6 shrink-0 items-center justify-center rounded-[3px] border-2 border-[var(--graphite)] bg-[var(--paper-card)]"
+    >
+      {score >= 7 && (
+        <DoodleCheck
+          className="h-4 w-4"
+          style={{ color: "var(--year-accent)" }}
+        />
+      )}
+      {score >= 4 && score < 7 && (
+        <span
+          className="h-0.5 w-3.5 rounded-full"
+          style={{ backgroundColor: "var(--graphite)" }}
+        />
+      )}
+    </span>
+  );
+}
+
 export function FactorBreakdown({ factorScores }: FactorBreakdownProps) {
-  const reduceMotion = useReducedMotion();
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
 
   const toggle = (key: string) => {
@@ -38,110 +62,100 @@ export function FactorBreakdown({ factorScores }: FactorBreakdownProps) {
   return (
     <section
       aria-labelledby="factor-breakdown-heading"
-      style={{ contentVisibility: "auto", containIntrinsicSize: "480px" }}
-      className="space-y-3"
+      style={{ contentVisibility: "auto", containIntrinsicSize: "520px" }}
     >
-      <h2
-        id="factor-breakdown-heading"
-        className="text-base font-semibold tracking-tight text-white sm:text-lg"
+      <SketchBox
+        seed="factor-checklist-page"
+        edge="cut"
+        fill="solid-paper"
+        paperColor="var(--paper-card)"
+        strokeWidth={1.9}
+        contentClassName="p-4 sm:p-5"
       >
-        8-Factor Breakdown
-      </h2>
+        <h2
+          id="factor-breakdown-heading"
+          className="mb-3 font-display text-2xl text-[var(--graphite)]"
+        >
+          8-Factor Checklist
+        </h2>
 
-      <div className="grid grid-cols-1 gap-2.5">
-        {FACTOR_ORDER.map((key, idx) => {
-          const item = factorScores[key];
-          const meta = FACTOR_META[key];
-          const isOpen = Boolean(expanded[key]);
-          const isVisible = item.visibility === "visible";
-          const pct = Math.max(0, Math.min(1, item.average / 10));
+        <div className="flex flex-col divide-y divide-dashed divide-[var(--graphite)]/20">
+          {FACTOR_ORDER.map((key, idx) => {
+            const item = factorScores[key];
+            const meta = FACTOR_META[key];
+            const isOpen = Boolean(expanded[key]);
+            const isVisible = item.visibility === "visible";
 
-          return (
-            <Card
-              key={key}
-              className="rounded-2xl border-white/10 bg-white/[0.04] backdrop-blur-md"
-            >
-              <CardContent className="p-0">
+            return (
+              <div key={key} className="py-2 first:pt-0 last:pb-0">
                 <button
                   type="button"
                   onClick={() => toggle(key)}
                   aria-expanded={isOpen}
-                  className="flex min-h-[56px] w-full flex-col gap-2.5 p-4 text-left transition-colors hover:bg-white/[0.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-2xl"
+                  className="flex min-h-[52px] w-full flex-col gap-2 rounded-[4px] p-2 text-left transition-colors hover:bg-[var(--year-accent-soft)]/25 focus-visible:outline-none"
                 >
                   <div className="flex w-full flex-wrap items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
-                      <span className="text-sm font-semibold text-zinc-100">
+                    <div className="flex items-center gap-2.5">
+                      <DrawnCheckbox score={item.average} />
+                      <span className="text-base font-semibold text-[var(--graphite)]">
                         {meta.label}
                       </span>
-                      <Badge
-                        variant="outline"
+                      <span
                         className={cn(
-                          "gap-1 text-[10px] font-medium",
+                          "inline-flex items-center gap-1 text-sm",
                           isVisible
-                            ? "border-emerald-400/30 bg-emerald-400/10 text-emerald-200"
-                            : "border-amber-400/30 bg-amber-400/10 text-amber-200",
+                            ? "text-[var(--graphite-soft)]"
+                            : "text-[var(--pencil-red)]",
                         )}
                       >
                         {isVisible ? (
-                          <Eye className="h-3 w-3" aria-hidden="true" />
+                          <DoodleEye className="h-3.5 w-3.5" />
                         ) : (
-                          <EyeOff className="h-3 w-3" aria-hidden="true" />
+                          <DoodleEyeOff className="h-3.5 w-3.5" />
                         )}
-                        {isVisible ? "Visible" : "Not visible"}
-                      </Badge>
+                        <span>{isVisible ? "seen" : "hidden"}</span>
+                      </span>
                     </div>
 
-                    <div className="flex items-center gap-2.5">
-                      <span className="text-sm font-bold tabular-nums text-white">
+                    <div className="flex items-center gap-2">
+                      <span className="text-base font-bold tabular-nums text-[var(--graphite)]">
                         {item.average.toFixed(1)}
-                        <span className="text-xs font-normal text-muted-foreground">
+                        <span className="text-sm font-normal text-[var(--graphite-soft)]">
                           /10
                         </span>
                       </span>
-                      <ChevronDown
+                      <DoodleChevron
                         className={cn(
-                          "h-4 w-4 text-muted-foreground transition-transform duration-200",
+                          "h-4 w-4 text-[var(--graphite-soft)] transition-transform duration-200",
                           isOpen && "rotate-180",
                         )}
-                        aria-hidden="true"
                       />
                     </div>
                   </div>
 
-                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/10">
-                    <m.div
-                      initial={{ scaleX: reduceMotion ? pct : 0 }}
-                      animate={{ scaleX: pct }}
-                      transition={{
-                        duration: reduceMotion ? 0 : 0.5,
-                        delay: reduceMotion ? 0 : idx * 0.04,
-                        ease: "easeOut",
-                      }}
-                      style={{ transformOrigin: "left center" }}
-                      className="h-full w-full rounded-full bg-gradient-to-r from-indigo-400 to-violet-400"
-                    />
-                  </div>
+                  <Scribble
+                    value={item.average / 10}
+                    color="var(--year-accent)"
+                    delay={idx * 0.03}
+                  />
                 </button>
 
                 {isOpen && (
-                  <div className="border-t border-white/10 px-4 py-3 text-xs leading-relaxed text-zinc-300 sm:text-sm">
-                    <p className="mb-2 text-zinc-200">{item.evidence}</p>
-                    <div className="flex flex-wrap gap-2 text-[11px] tabular-nums text-muted-foreground">
+                  <div className="mt-2 ml-6 rounded-[4px] border-l-2 border-dashed border-[var(--graphite)]/40 bg-[var(--paper-card-alt)] px-4 py-3 text-[var(--graphite)] sm:ml-8">
+                    <p className="prose-sketch mb-2">{item.evidence}</p>
+                    <div className="flex flex-wrap gap-3 font-sans text-sm tabular-nums text-[var(--graphite-soft)]">
                       <span>Newbie: {item.tech_newbie}</span>
-                      <span>•</span>
                       <span>Student: {item.normal_college_student}</span>
-                      <span>•</span>
                       <span>Junior Pro: {item.new_to_professional_life}</span>
-                      <span>•</span>
                       <span>Veteran: {item.veteran_tech_expert}</span>
                     </div>
                   </div>
                 )}
-              </CardContent>
-            </Card>
-          );
-        })}
-      </div>
+              </div>
+            );
+          })}
+        </div>
+      </SketchBox>
     </section>
   );
 }
